@@ -2,1161 +2,771 @@
  * =========================================================================
  * 🎓 GAUTAM TEACHING CENTRE (GTC) - OFFICIAL CBT QUESTION BANK
  * File: js/questions.js
- * Subject: सामान्य विज्ञान (General Science - 10 Topics Complete Set)
- * Total Questions: 50 (5 Questions Per Topic)
- * 
- * Verified Official Answer Key (50 Questions):
- * Q01-Q10: B C D A B | A C B D C
- * Q11-Q20: B A C D B | A C B D A
- * Q21-Q30: B C A D C | B A D C B
- * Q31-Q40: B C D A B | C A D B C
- * Q41-Q50: B C A D B | C D A B C
+ * Subject: गणित एवं तर्कशक्ति (Mathematics & Reasoning - Moderate to High)
+ * Topics: Square & Rectangle (4), Cube & Cuboid (4), SI & CI (4),
+ *         Profit & Loss (4), Percentage (3), BODMAS (3),
+ *         Formula-Based Algebra (3), Reasoning (5)
+ * Total Questions: 30 (100% Clean Unicode — Zero LaTeX)
+ *
+ * Verified Official Answer Key (30 Questions):
+ * Q01-Q10: B C A D B | A C D B C
+ * Q11-Q20: A D B C A | D B C A D
+ * Q21-Q30: B C A D B | C A D B C
  * =========================================================================
  */
 
 const questions = [
   // =======================================================================
-  // 🫀 1. मानव शरीर एवं स्वास्थ्य (Human Body & Health) [Q1 - Q5]
+  // 📐 1. वर्ग एवं आयत (Square & Rectangle) [Q1 - Q4]
   // =======================================================================
 
-  // Q1 Target Key: B (यकृत / Liver)
+  // Q1 Target Key: B (900 मी²)
   {
     id: 1,
-    topic: "मानव शरीर एवं स्वास्थ्य",
-    question_hi: "मानव शरीर की सबसे बड़ी ग्रंथि कौन-सी है?",
-    question_en: "Which is the largest gland in the human body?",
-    options_hi: ["(a) अग्न्याशय (Pancreas)", "(b) यकृत (Liver)", "(c) थायरॉइड ग्रंथि (Thyroid)", "(d) पीयूष ग्रंथि (Pituitary)"],
-    options_en: ["(a) Pancreas", "(b) Liver", "(c) Thyroid Gland", "(d) Pituitary Gland"],
+    topic: "वर्ग एवं आयत (Square & Rectangle)",
+    question_hi: "एक आयताकार पार्क की लंबाई 50 मी और चौड़ाई 30 मी है। इसके बाहर चारों ओर 5 मी चौड़ा एक समान रास्ता बनाया गया है। इस रास्ते का क्षेत्रफल कितना होगा?",
+    question_en: "A rectangular park is 50 m long and 30 m wide. A uniform path of width 5 m is built all around outside it. What is the area of this path?",
+    options_hi: ["(a) 800 मी²", "(b) 900 मी²", "(c) 850 मी²", "(d) 1000 मी²"],
+    options_en: ["(a) 800 m²", "(b) 900 m²", "(c) 850 m²", "(d) 1000 m²"],
     answer: "(b)",
-    formula_hi: "मानव शरीर की सबसे बड़ी आंतरिक ग्रंथि = यकृत (Liver) [भार: लगभग 1.5 किग्रा]",
-    formula_en: "Largest internal gland of human body = Liver [Weight: ~1.5 kg]",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• मानव शरीर की सबसे बड़ी ग्रंथि <b>यकृत (Liver)</b> है।<br>• यह पित्त रस (Bile Juice) का निर्माण करता है जो वसा के पाचन में सहायक होता है।<br><br><b>2. अन्य विकल्पों का विश्लेषण:</b><br>• <b>त्वचा (Skin):</b> यह शरीर का सबसे बड़ा बाह्य अंग (Organ) है।<br>• <b>पीयूष ग्रंथि (Pituitary):</b> इसे मास्टर ग्रंथि कहते हैं और यह सबसे छोटी अंतःस्रावी ग्रंथि है।",
-    solution_en: "<b>1. Key Fact:</b><br>• The <b>Liver</b> is the largest gland in the human body.<br>• It secretes bile juice which helps in the digestion of fats.<br><br><b>2. Other Options:</b><br>• <b>Skin</b> is the largest external organ.<br>• <b>Pituitary gland</b> is the master gland.",
-    trick_hi: "याद रखें: सबसे बड़ा अंग पूछे तो 'त्वचा', और सबसे बड़ी ग्रंथि पूछे तो 'यकृत (Liver)'!",
-    trick_en: "Largest Organ = Skin | Largest Gland = Liver!",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#065f46" text-anchor="middle">मानव शरीर की सबसे बड़ी ग्रंथि</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#059669" text-anchor="middle">यकृत (Liver) — पित्त रस का निर्माण</text>
+    formula_hi: "बाहरी रास्ते का क्षेत्रफल = 2w(L + B + 2w)  [जहाँ w = रास्ते की चौड़ाई]",
+    formula_en: "Area of Outer Path = 2w(L + B + 2w)  [where w = width of path]",
+    solution_hi: "<b>1. पार्क का आंतरिक क्षेत्रफल:</b><br>• लंबाई (L) = 50 मी, चौड़ाई (B) = 30 मी<br>• आंतरिक क्षेत्रफल = 50 × 30 = 1500 मी²<br><br><b>2. रास्ते सहित बाहरी क्षेत्रफल:</b><br>• बाहरी लंबाई = 50 + (5 + 5) = 60 मी<br>• बाहरी चौड़ाई = 30 + (5 + 5) = 40 मी<br>• बाहरी क्षेत्रफल = 60 × 40 = 2400 मी²<br><br><b>3. रास्ते का क्षेत्रफल:</b><br>• 2400 − 1500 = <b>900 मी²</b>",
+    solution_en: "<b>1. Inner Area of Park:</b><br>• L = 50 m, B = 30 m ⇒ Inner Area = 50 × 30 = 1500 m²<br><br><b>2. Outer Dimensions (including path):</b><br>• Outer L = 50 + 2(5) = 60 m, Outer B = 30 + 2(5) = 40 m<br>• Outer Area = 60 × 40 = 2400 m²<br><br><b>3. Area of Path:</b><br>• 2400 − 1500 = <b>900 m²</b>",
+    trick_hi: "सीधा सूत्र लगाएं: 2w(L + B + 2w) = 2×5(50 + 30 + 10) = 10 × 90 = 900 मी²!",
+    trick_en: "Direct formula: 2w(L + B + 2w) = 10 × 90 = 900 m²!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="65" y="12" width="220" height="90" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+      <rect x="95" y="30" width="160" height="54" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>
+      <text x="175" y="54" font-size="11.5" font-weight="800" fill="#166534" text-anchor="middle">पार्क: 50 मी × 30 मी</text>
+      <text x="175" y="72" font-size="11" font-weight="800" fill="#15803d" text-anchor="middle">क्षेत्रफल = 1500 मी²</text>
+      <text x="175" y="25" font-size="10.5" font-weight="800" fill="#92400e" text-anchor="middle">बाहरी रास्ता (w = 5 मी) ➔ क्षेत्रफल = 900 मी²</text>
+      <text x="175" y="97" font-size="10.5" font-weight="800" fill="#b45309" text-anchor="middle">बाहरी माप: 60 मी × 40 मी = 2400 मी²</text>
     </svg>`
   },
 
-  // Q2 Target Key: C (गुर्दे / Kidneys)
+  // Q2 Target Key: C (20 सेमी)
   {
     id: 2,
-    topic: "मानव शरीर एवं स्वास्थ्य",
-    question_hi: "रक्त को शुद्ध करने का कार्य कौन करता है?",
-    question_en: "Which organ performs the function of purifying (filtering) blood in the human body?",
-    options_hi: ["(a) हृदय (Heart)", "(b) आमाशय (Stomach)", "(c) गुर्दे (Kidneys)", "(d) यकृत (Liver)"],
-    options_en: ["(a) Heart", "(b) Stomach", "(c) Kidneys", "(d) Liver"],
+    topic: "वर्ग एवं आयत (Square & Rectangle)",
+    question_hi: "एक वर्ग का विकर्ण 10√2 सेमी है। एक दूसरे वर्ग का क्षेत्रफल पहले वर्ग के क्षेत्रफल का दोगुना है। दूसरे वर्ग के विकर्ण की लंबाई क्या होगी?",
+    question_en: "The diagonal of a square is 10√2 cm. The area of a second square is double the area of the first square. What is the length of the diagonal of the second square?",
+    options_hi: ["(a) 15 सेमी", "(b) 20√2 सेमी", "(c) 20 सेमी", "(d) 10√2 सेमी"],
+    options_en: ["(a) 15 cm", "(b) 20√2 cm", "(c) 20 cm", "(d) 10√2 cm"],
     answer: "(c)",
-    formula_hi: "रक्त का छनन (Ultrafiltration) एवं शुद्धिकरण = गुर्दे (Kidneys / वृक्क)",
-    formula_en: "Blood filtration and nitrogenous waste removal = Kidneys",
-    solution_hi: "<b>1. मुख्य कार्य:</b><br>• मानव शरीर में रक्त को छानकर शुद्ध करने (अपशिष्ट पदार्थ जैसे यूरिया को अलग करने) का कार्य <b>गुर्दे (Kidneys / वृक्क)</b> करते हैं।<br>• गुर्दे की कार्यात्मक इकाई को <b>नेफ्रॉन (Nephron)</b> कहा जाता है।<br><br><b>2. विशेष अंतर:</b><br>• फेफड़े रक्त में ऑक्सीजन मिलाते हैं, जबकि गुर्दे रक्त से अशुद्धियों को छानकर मूत्र के रूप में बाहर निकालते हैं।",
-    solution_en: "<b>1. Core Function:</b><br>• <b>Kidneys</b> filter the blood to remove nitrogenous waste products (like urea) and excess water as urine.<br>• The structural and functional unit of the kidney is the <b>Nephron</b>.",
-    trick_hi: "किडनी (गुर्दे) शरीर का 'वाटर और ब्लड फिल्टर' है जो रक्त से यूरिया छानता है।",
-    trick_en: "Kidneys act as the natural blood filter of the body.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#1e40af" text-anchor="middle">रक्त शुद्धिकरण एवं छनन (Blood Filtration)</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#2563eb" text-anchor="middle">गुर्दे (Kidneys) • इकाई: नेफ्रॉन (Nephron)</text>
+    formula_hi: "वर्ग का क्षेत्रफल = (विकर्ण)² / 2  ⇒  यदि क्षेत्रफल दोगुना हो तो d₂ = √2 × d₁",
+    formula_en: "Area of Square = (Diagonal)² / 2  ⇒  For double area, d₂ = √2 × d₁",
+    solution_hi: "<b>1. पहले वर्ग का क्षेत्रफल:</b><br>• विकर्ण (d₁) = 10√2 सेमी<br>• क्षेत्रफल (A₁) = (10√2)² / 2 = 200 / 2 = 100 सेमी²<br><br><b>2. दूसरे वर्ग का क्षेत्रफल एवं विकर्ण:</b><br>• प्रश्नानुसार, A₂ = 2 × A₁ = 2 × 100 = 200 सेमी²<br>• d₂² / 2 = 200 ⇒ d₂² = 400 ⇒ d₂ = √400 = <b>20 सेमी</b>",
+    solution_en: "<b>1. Area of First Square:</b><br>• A₁ = (10√2)² / 2 = 200 / 2 = 100 cm²<br><br><b>2. Diagonal of Second Square:</b><br>• A₂ = 2 × 100 = 200 cm²<br>• d₂² / 2 = 200 ⇒ d₂² = 400 ⇒ d₂ = <b>20 cm</b>",
+    trick_hi: "यदि क्षेत्रफल k गुना हो, तो विकर्ण √k गुना हो जाता है: 10√2 × √2 = 20 सेमी!",
+    trick_en: "If area becomes k times, diagonal becomes √k times: 10√2 × √2 = 20 cm!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="35" y="22" width="65" height="65" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+      <line x1="35" y1="87" x2="100" y2="22" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4 2"/>
+      <text x="67" y="103" font-size="10.5" font-weight="800" fill="#1e40af" text-anchor="middle">d₁ = 10√2 (A=100)</text>
+      <text x="155" y="58" font-size="13" font-weight="900" fill="#0f172a" text-anchor="middle">× 2 क्षेत्रफल ➔</text>
+      <rect x="215" y="12" width="85" height="85" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+      <line x1="215" y1="97" x2="300" y2="12" stroke="#dc2626" stroke-width="2" stroke-dasharray="4 2"/>
+      <text x="257" y="110" font-size="11" font-weight="900" fill="#065f46" text-anchor="middle">d₂ = 20 सेमी (A=200)</text>
     </svg>`
   },
 
-  // Q3 Target Key: D (चार / Four)
+  // Q3 Target Key: A (128 सेमी²)
   {
     id: 3,
-    topic: "मानव शरीर एवं स्वास्थ्य",
-    question_hi: "मानव हृदय में कितने कक्ष होते हैं?",
-    question_en: "How many chambers are there in the human heart?",
-    options_hi: ["(a) दो", "(b) तीन", "(c) पाँच", "(d) चार"],
-    options_en: ["(a) Two", "(b) Three", "(c) Five", "(d) Four"],
-    answer: "(d)",
-    formula_hi: "मानव हृदय के कक्ष = 4 (2 अलिंद + 2 निलय)",
-    formula_en: "Chambers in Human Heart = 4 (2 Atria + 2 Ventricles)",
-    solution_hi: "<b>1. हृदय की संरचना:</b><br>• मानव हृदय में कुल <b>चार (4) कक्ष</b> होते हैं:<br>  1. दायाँ अलिंद (Right Atrium)<br>  2. बायाँ अलिंद (Left Atrium)<br>  3. दायाँ निलय (Right Ventricle)<br>  4. बायाँ निलय (Left Ventricle)<br><br><b>2. लाभ:</b><br>• चार कक्ष होने के कारण ऑक्सीजन युक्त (शुद्ध) और कार्बन डाइऑक्साइड युक्त (अशुद्ध) रक्त आपस में नहीं मिलते।",
-    solution_en: "<b>1. Structure of Heart:</b><br>• The human heart has <b>Four (4) chambers</b>: two upper Atria (left & right) and two lower Ventricles (left & right).<br>• This ensures complete separation of oxygenated and deoxygenated blood.",
-    trick_hi: "ऊपर के 2 कमरे 'अलिंद' और नीचे के 2 कमरे 'निलय' — कुल = 4 कक्ष!",
-    trick_en: "2 Upper Atria + 2 Lower Ventricles = 4 Chambers.",
-    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="108" xmlns="http://www.w3.org/2000/svg">
-      <rect x="35" y="15" width="130" height="40" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
-      <text x="100" y="40" font-size="11" font-weight="900" fill="#991b1b" text-anchor="middle">1. दायाँ अलिंद</text>
-      <rect x="185" y="15" width="130" height="40" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
-      <text x="250" y="40" font-size="11" font-weight="900" fill="#166534" text-anchor="middle">2. बायाँ अलिंद</text>
-      <rect x="35" y="62" width="130" height="40" rx="6" fill="#fecaca" stroke="#dc2626" stroke-width="1.6"/>
-      <text x="100" y="87" font-size="11" font-weight="900" fill="#991b1b" text-anchor="middle">3. दायाँ निलय</text>
-      <rect x="185" y="62" width="130" height="40" rx="6" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.6"/>
-      <text x="250" y="87" font-size="11" font-weight="900" fill="#166534" text-anchor="middle">4. बायाँ निलय</text>
+    topic: "वर्ग एवं आयत (Square & Rectangle)",
+    question_hi: "एक तार को मोड़कर 144 सेमी² क्षेत्रफल वाला एक वर्ग बनाया जाता है। यदि उसी तार को मोड़कर एक ऐसा आयत बनाया जाए जिसकी लंबाई 16 सेमी हो, तो उस आयत का क्षेत्रफल कितना होगा?",
+    question_en: "A wire is bent to form a square of area 144 cm². If the same wire is rebent to form a rectangle of length 16 cm, what will be the area of the rectangle?",
+    options_hi: ["(a) 128 सेमी²", "(b) 136 सेमी²", "(c) 144 सेमी²", "(d) 120 सेमी²"],
+    options_en: ["(a) 128 cm²", "(b) 136 cm²", "(c) 144 cm²", "(d) 120 cm²"],
+    answer: "(a)",
+    formula_hi: "तार की लंबाई समान रहती है ⇒ आयत का परिमाप = वर्ग का परिमाप",
+    formula_en: "Length of wire stays constant ⇒ Perimeter of Rectangle = Perimeter of Square",
+    solution_hi: "<b>1. वर्ग की भुजा एवं तार की कुल लंबाई:</b><br>• वर्ग की भुजा (a) = √144 = 12 सेमी<br>• तार की लंबाई (परिमाप) = 4 × 12 = 48 सेमी<br><br><b>2. आयत की चौड़ाई एवं क्षेत्रफल:</b><br>• 2(L + B) = 48 ⇒ L + B = 24<br>• 16 + B = 24 ⇒ B = 8 सेमी<br>• आयत का क्षेत्रफल = L × B = 16 × 8 = <b>128 सेमी²</b>",
+    solution_en: "<b>1. Side & Perimeter of Square:</b><br>• Side (a) = √144 = 12 cm ⇒ Wire Length = 4 × 12 = 48 cm<br><br><b>2. Breadth & Area of Rectangle:</b><br>• 2(16 + B) = 48 ⇒ 16 + B = 24 ⇒ B = 8 cm<br>• Area = 16 × 8 = <b>128 cm²</b>",
+    trick_hi: "अर्ध-परिमाप (L + B) = 2 × वर्ग की भुजा = 24; अतः B = 24 − 16 = 8 और क्षेत्रफल = 16 × 8 = 128 सेमी²!",
+    trick_en: "L + B = 2a = 24 ➔ B = 24 − 16 = 8 ➔ Area = 16 × 8 = 128 cm²!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="25" y="20" width="75" height="75" rx="4" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+      <text x="62" y="55" font-size="11" font-weight="800" fill="#3730a3" text-anchor="middle">a = 12</text>
+      <text x="62" y="72" font-size="10.5" font-weight="800" fill="#4f46e5" text-anchor="middle">P = 48 सेमी</text>
+      <text x="150" y="60" font-size="11.5" font-weight="900" fill="#0f172a" text-anchor="middle">समान तार ➔</text>
+      <rect x="195" y="28" width="130" height="58" rx="4" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+      <text x="260" y="53" font-size="11" font-weight="800" fill="#065f46" text-anchor="middle">L = 16, B = 8</text>
+      <text x="260" y="72" font-size="12" font-weight="900" fill="#059669" text-anchor="middle">क्षेत्रफल = 128 सेमी²</text>
     </svg>`
   },
 
-  // Q4 Target Key: A (स्टेपीज / Stapes)
+  // Q4 Target Key: D (120 सेमी²)
   {
     id: 4,
-    topic: "मानव शरीर एवं स्वास्थ्य",
-    question_hi: "मानव शरीर की सबसे छोटी हड्डी कौन-सी है?",
-    question_en: "Which is the smallest bone in the human body?",
-    options_hi: ["(a) स्टेपीज (कान में)", "(b) फीमर (जांघ में)", "(c) टिबिया (पैर में)", "(d) ह्यूमरस (भुजा में)"],
-    options_en: ["(a) Stapes (in Ear)", "(b) Femur (in Thigh)", "(c) Tibia (in Leg)", "(d) Humerus (in Arm)"],
-    answer: "(a)",
-    formula_hi: "सबसे छोटी हड्डी = स्टेपीज (मध्य कान में स्थित, लंबाई ~3 मिमी)",
-    formula_en: "Smallest Bone = Stapes (Located in middle ear, length ~3 mm)",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• मानव शरीर की सबसे छोटी और सबसे हल्की हड्डी <b>स्टेपीज (Stapes)</b> है, जो हमारे <b>मध्य कान (Middle Ear)</b> में पाई जाती है।<br>• प्रत्येक कान में 3 हड्डियाँ होती हैं: मेलियस, इनकस और स्टेपीज।",
-    solution_en: "<b>1. Key Fact:</b><br>• <b>Stapes</b> (stirrup) is the smallest and lightest bone in the human body, located in the middle ear.<br>• Its size is only about 3 millimeters.",
-    trick_hi: "कान की 'स्टेपीज' सबसे छोटी और जांघ की 'फीमर' सबसे लंबी हड्डी है।",
-    trick_en: "Smallest = Stapes (Ear) | Longest = Femur (Thigh).",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#92400e" text-anchor="middle">मानव शरीर की सबसे छोटी हड्डी</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#b45309" text-anchor="middle">स्टेपीज (Stapes) — मध्य कान में स्थित</text>
+    topic: "वर्ग एवं आयत (Square & Rectangle)",
+    question_hi: "एक आयत का परिमाप 46 सेमी और उसके विकर्ण की लंबाई 17 सेमी है। उस आयत का क्षेत्रफल कितना होगा?",
+    question_en: "The perimeter of a rectangle is 46 cm and the length of its diagonal is 17 cm. What is the area of the rectangle?",
+    options_hi: ["(a) 135 सेमी²", "(b) 112 सेमी²", "(c) 140 सेमी²", "(d) 120 सेमी²"],
+    options_en: ["(a) 135 cm²", "(b) 112 cm²", "(c) 140 cm²", "(d) 120 cm²"],
+    answer: "(d)",
+    formula_hi: "(L + B)² = (L² + B²) + 2LB  ⇒  क्षेत्रफल (LB) = [(L + B)² − d²] / 2",
+    formula_en: "(L + B)² = (L² + B²) + 2LB  ⇒  Area (LB) = [(L + B)² − d²] / 2",
+    solution_hi: "<b>1. दिए गए मान:</b><br>• परिमाप = 2(L + B) = 46 ⇒ L + B = 23 सेमी<br>• विकर्ण (d) = √(L² + B²) = 17 ⇒ L² + B² = 17² = 289<br><br><b>2. बीजगणितीय सूत्र का प्रयोग:</b><br>• (L + B)² = L² + B² + 2LB<br>• 23² = 289 + 2LB ⇒ 529 − 289 = 2LB<br>• 2LB = 240 ⇒ LB = <b>120 सेमी²</b>",
+    solution_en: "<b>1. Given Relations:</b><br>• 2(L + B) = 46 ⇒ L + B = 23 cm<br>• L² + B² = 17² = 289<br><br><b>2. Finding Area (LB):</b><br>• (L + B)² = L² + B² + 2LB ⇒ 529 = 289 + 2LB<br>• 2LB = 240 ⇒ LB = <b>120 cm²</b>",
+    trick_hi: "पाइथागोरस त्रिक (8, 15, 17) याद रखें: 8 + 15 = 23 (अर्ध-परिमाप), अतः क्षेत्रफल = 8 × 15 = 120 सेमी²!",
+    trick_en: "Pythagorean Triplet (8, 15, 17): 8 + 15 = 23 ➔ Area = 8 × 15 = 120 cm²!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="65" y="18" width="220" height="78" rx="4" fill="#f0f9ff" stroke="#0284c7" stroke-width="2"/>
+      <line x1="65" y1="96" x2="285" y2="18" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 3"/>
+      <text x="175" y="52" font-size="12" font-weight="900" fill="#dc2626" text-anchor="middle" transform="rotate(-19 175 52)">विकर्ण d = 17 सेमी</text>
+      <text x="175" y="110" font-size="11.5" font-weight="800" fill="#0369a1" text-anchor="middle">L = 15 सेमी  |  B = 8 सेमी  |  क्षेत्रफल = 120 सेमी²</text>
     </svg>`
   },
 
-  // Q5 Target Key: B (फीमर / Femur)
+  // =======================================================================
+  // 📦 2. घन एवं घनाभ (Cube & Cuboid) [Q5 - Q8]
+  // =======================================================================
+
+  // Q5 Target Key: B (216 सेमी²)
   {
     id: 5,
-    topic: "मानव शरीर एवं स्वास्थ्य",
-    question_hi: "मानव शरीर की सबसे लंबी हड्डी कौन-सी है?",
-    question_en: "Which is the longest bone in the human body?",
-    options_hi: ["(a) स्टेपीज (कान की हड्डी)", "(b) फीमर (जांघ की हड्डी)", "(c) रेडियस (हाथ की हड्डी)", "(d) पटेला (घुटने की हड्डी)"],
-    options_en: ["(a) Stapes (Ear bone)", "(b) Femur (Thigh bone)", "(c) Radius (Arm bone)", "(d) Patella (Knee bone)"],
+    topic: "घन एवं घनाभ (Cube & Cuboid)",
+    question_hi: "3 सेमी, 4 सेमी और 5 सेमी भुजा वाले धातु के तीन छोटे घनों को पिघलाकर एक बड़ा घन बनाया जाता है। नए बड़े घन का कुल पृष्ठीय क्षेत्रफल कितना होगा?",
+    question_en: "Three small metallic cubes of edges 3 cm, 4 cm, and 5 cm are melted to form a single large cube. What is the total surface area of the new cube?",
+    options_hi: ["(a) 144 सेमी²", "(b) 216 सेमी²", "(c) 256 सेमी²", "(d) 180 सेमी²"],
+    options_en: ["(a) 144 cm²", "(b) 216 cm²", "(c) 256 cm²", "(d) 180 cm²"],
     answer: "(b)",
-    formula_hi: "मानव शरीर की सबसे लंबी व मजबूत हड्डी = फीमर (जांघ की हड्डी)",
-    formula_en: "Longest & Strongest Bone = Femur (Thigh bone)",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• मानव शरीर की सबसे लंबी और सबसे मजबूत हड्डी <b>फीमर (Femur)</b> है, जिसे उरु अस्थि या <b>जांघ की हड्डी (Thigh Bone)</b> भी कहते हैं।<br>• यह शरीर के कुल भार को सहारा देने का मुख्य कार्य करती है।",
-    solution_en: "<b>1. Key Fact:</b><br>• The <b>Femur</b> (thigh bone) is the longest, heaviest, and strongest bone in the human body.",
-    trick_hi: "जांघ की हड्डी 'फीमर' शरीर की सबसे लंबी और सबसे मजबूत हड्डी होती है।",
-    trick_en: "Femur in the thigh is the longest bone in our skeleton.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#0369a1" text-anchor="middle">मानव शरीर की सबसे लंबी एवं मजबूत हड्डी</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#0284c7" text-anchor="middle">फीमर (Femur) — जांघ की हड्डी</text>
+    formula_hi: "नए घन का आयतन A³ = a₁³ + a₂³ + a₃³  |  कुल पृष्ठीय क्षेत्रफल = 6A²",
+    formula_en: "Volume A³ = a₁³ + a₂³ + a₃³  |  Total Surface Area = 6A²",
+    solution_hi: "<b>1. बड़े घन का आयतन एवं भुजा:</b><br>• A³ = 3³ + 4³ + 5³ = 27 + 64 + 125 = 216 सेमी³<br>• बड़े घन की भुजा (A) = ∛216 = 6 सेमी<br><br><b>2. कुल पृष्ठीय क्षेत्रफल (TSA):</b><br>• TSA = 6A² = 6 × 6² = 6 × 36 = <b>216 सेमी²</b>",
+    solution_en: "<b>1. Volume & Edge of New Cube:</b><br>• A³ = 3³ + 4³ + 5³ = 27 + 64 + 125 = 216 cm³<br>• Edge (A) = ∛216 = 6 cm<br><br><b>2. Total Surface Area:</b><br>• TSA = 6A² = 6 × 36 = <b>216 cm²</b>",
+    trick_hi: "प्रसिद्ध घन त्रिक याद रखें: 3³ + 4³ + 5³ = 6³! अतः नई भुजा = 6 और TSA = 6 × 6² = 216 सेमी²!",
+    trick_en: "Famous Cube Identity: 3³ + 4³ + 5³ = 6³ ➔ Edge = 6 ➔ TSA = 6 × 36 = 216 cm²!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="20" y="18" width="310" height="78" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
+      <text x="175" y="44" font-size="12" font-weight="800" fill="#065f46" text-anchor="middle">3³ (27) + 4³ (64) + 5³ (125) = 216 = 6³</text>
+      <text x="175" y="66" font-size="12" font-weight="800" fill="#047857" text-anchor="middle">नए घन की भुजा A = 6 सेमी</text>
+      <text x="175" y="86" font-size="13.5" font-weight="900" fill="#059669" text-anchor="middle">कुल पृष्ठीय क्षेत्रफल = 6 × 6² = 216 सेमी²</text>
     </svg>`
   },
 
-  // =======================================================================
-  // 🍎 2. पोषण एवं विटामिन (Nutrition & Vitamins) [Q6 - Q10]
-  // =======================================================================
-
-  // Q6 Target Key: A (कार्बोहाइड्रेट / Carbohydrate)
+  // Q6 Target Key: A (504 सेमी²)
   {
     id: 6,
-    topic: "पोषण एवं विटामिन",
-    question_hi: "शरीर को ऊर्जा देने वाला मुख्य पोषक तत्व कौन-सा है?",
-    question_en: "Which is the main energy-giving nutrient for the body?",
-    options_hi: ["(a) कार्बोहाइड्रेट", "(b) प्रोटीन", "(c) विटामिन", "(d) खनिज लवण"],
-    options_en: ["(a) Carbohydrate", "(b) Protein", "(c) Vitamin", "(d) Minerals"],
+    topic: "घन एवं घनाभ (Cube & Cuboid)",
+    question_hi: "6 सेमी भुजा वाले तीन समान घनों को एक के बाद एक सटाकर रखकर एक घनाभ बनाया जाता है। इस प्रकार बने घनाभ का कुल पृष्ठीय क्षेत्रफल कितना होगा?",
+    question_en: "Three identical cubes of side 6 cm each are joined end-to-end to form a cuboid. What is the total surface area of the resulting cuboid?",
+    options_hi: ["(a) 504 सेमी²", "(b) 648 सेमी²", "(c) 576 सेमी²", "(d) 432 सेमी²"],
+    options_en: ["(a) 504 cm²", "(b) 648 cm²", "(c) 576 cm²", "(d) 432 cm²"],
     answer: "(a)",
-    formula_hi: "त्वरित एवं मुख्य ऊर्जादायक पोषक तत्व = कार्बोहाइड्रेट (चावल, रोटी, आलू, ग्लूकोज)",
-    formula_en: "Primary Energy-Giving Nutrient = Carbohydrate (Rice, Wheat, Potato, Glucose)",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• हमारे शरीर को दैनिक कार्यों के लिए तुरंत और मुख्य ऊर्जा देने वाला पोषक तत्व <b>कार्बोहाइड्रेट (Carbohydrate)</b> है।<br>• पाचन के बाद कार्बोहाइड्रेट <b>ग्लूकोज</b> में बदल जाता है जो कोशिकाओं को ऊर्जा प्रदान करता है।",
-    solution_en: "<b>1. Key Fact:</b><br>• <b>Carbohydrates</b> are the primary source of immediate energy for the human body.<br>• Sources include wheat, rice, potatoes, bananas, and sugar.",
-    trick_hi: "ऊर्जा के लिए 'कार्बोहाइड्रेट', शरीर निर्माण के लिए 'प्रोटीन', और रोगों से रक्षा के लिए 'विटामिन'!",
-    trick_en: "Energy = Carbohydrates | Body-building = Proteins | Protection = Vitamins!",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#065f46" text-anchor="middle">शरीर को ऊर्जा देने वाला मुख्य पोषक तत्व</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#059669" text-anchor="middle">⚡ कार्बोहाइड्रेट (Carbohydrate)</text>
+    formula_hi: "घनाभ का कुल पृष्ठीय क्षेत्रफल = 2(LB + BH + HL)  |  n घनों का शॉर्टकट = (4n + 2)a²",
+    formula_en: "TSA of Cuboid = 2(LB + BH + HL)  |  Shortcut for n joined cubes = (4n + 2)a²",
+    solution_hi: "<b>1. नए घनाभ की विमाएँ:</b><br>• लंबाई (L) = 6 + 6 + 6 = 18 सेमी<br>• चौड़ाई (B) = 6 सेमी, ऊँचाई (H) = 6 सेमी<br><br><b>2. कुल पृष्ठीय क्षेत्रफल:</b><br>• TSA = 2(LB + BH + HL)<br>• = 2(18 × 6 + 6 × 6 + 6 × 18)<br>• = 2(108 + 36 + 108) = 2 × 252 = <b>504 सेमी²</b>",
+    solution_en: "<b>1. Dimensions of Cuboid:</b><br>• L = 6 + 6 + 6 = 18 cm, B = 6 cm, H = 6 cm<br><br><b>2. Total Surface Area:</b><br>• TSA = 2(18×6 + 6×6 + 6×18) = 2(252) = <b>504 cm²</b>",
+    trick_hi: "3 घनों को जोड़ने पर (4n + 2) = 14 फलक बाहर दिखते हैं ➔ 14 × 6² = 14 × 36 = 504 सेमी²!",
+    trick_en: "Visible faces for n cubes = (4n + 2) = 14 ➔ 14 × 36 = 504 cm²!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="45" y="25" width="85" height="50" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+      <rect x="130" y="25" width="85" height="50" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+      <rect x="215" y="25" width="85" height="50" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+      <text x="87" y="54" font-size="11" font-weight="800" fill="#1e40af" text-anchor="middle">6 सेमी</text>
+      <text x="172" y="54" font-size="11" font-weight="800" fill="#1e40af" text-anchor="middle">6 सेमी</text>
+      <text x="257" y="54" font-size="11" font-weight="800" fill="#1e40af" text-anchor="middle">6 सेमी</text>
+      <text x="175" y="98" font-size="12" font-weight="900" fill="#1e3a8a" text-anchor="middle">L = 18, B = 6, H = 6 ➔ TSA = 504 सेमी²</text>
     </svg>`
   },
 
-  // Q7 Target Key: C (प्रोटीन / Protein)
+  // Q7 Target Key: C (17 मी)
   {
     id: 7,
-    topic: "पोषण एवं विटामिन",
-    question_hi: "शरीर की वृद्धि एवं मरम्मत के लिए कौन-सा पोषक तत्व आवश्यक है?",
-    question_en: "Which nutrient is essential for the growth and repair of the body?",
-    options_hi: ["(a) कार्बोहाइड्रेट", "(b) वसा", "(c) प्रोटीन", "(d) जल"],
-    options_en: ["(a) Carbohydrate", "(b) Fat", "(c) Protein", "(d) Water"],
+    topic: "घन एवं घनाभ (Cube & Cuboid)",
+    question_hi: "एक घनाभाकार कमरे की लंबाई 12 मी, चौड़ाई 9 मी और ऊँचाई 8 मी है। इस कमरे में रखी जा सकने वाली सबसे लंबी छड़ (Rod) की लंबाई कितनी होगी?",
+    question_en: "The length, breadth, and height of a cuboidal room are 12 m, 9 m, and 8 m respectively. What is the length of the longest rod that can be placed inside this room?",
+    options_hi: ["(a) 15 मी", "(b) 16 मी", "(c) 17 मी", "(d) 19 मी"],
+    options_en: ["(a) 15 m", "(b) 16 m", "(c) 17 m", "(d) 19 m"],
     answer: "(c)",
-    formula_hi: "शरीर वर्धक भोजन (Body-Building Food) = प्रोटीन",
-    formula_en: "Body-Building & Tissue Repair Nutrient = Protein",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• शरीर की नई कोशिकाओं के निर्माण, शारीरिक वृद्धि और टूटे-फूटे ऊतकों की मरम्मत के लिए <b>प्रोटीन (Protein)</b> आवश्यक है।<br>• प्रोटीन के प्रमुख स्रोत: दालें, सोयाबीन, दूध, पनीर, अंडे और मूंगफली हैं।",
-    solution_en: "<b>1. Key Fact:</b><br>• <b>Proteins</b> are known as body-building nutrients because they are essential for body growth and repair of damaged tissues.<br>• Rich sources: Pulses, soybean, milk, eggs, and nuts.",
-    trick_hi: "मांसपेशियों और शरीर की वृद्धि व मरम्मत (Repair) करने वाला मिस्त्री 'प्रोटीन' है!",
-    trick_en: "Protein = Body Builder & Tissue Repairer.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#3730a3" text-anchor="middle">शरीर की वृद्धि एवं ऊतकों की मरम्मत</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#4f46e5" text-anchor="middle">💪 प्रोटीन (Protein) — दालें, सोयाबीन, दूध</text>
+    formula_hi: "घनाभ का मुख्य विकर्ण (सबसे लंबी छड़) = √(L² + B² + H²)",
+    formula_en: "Space Diagonal of Cuboid (Longest Rod) = √(L² + B² + H²)",
+    solution_hi: "<b>1. मुख्य सिद्धांत:</b><br>• किसी घनाभाकार कमरे में रखी जा सकने वाली सबसे लंबी छड़ उस कमरे के मुख्य विकर्ण (Space Diagonal) के बराबर होती है।<br><br><b>2. गणना:</b><br>• विकर्ण = √(12² + 9² + 8²)<br>• = √(144 + 81 + 64) = √289 = <b>17 मी</b>",
+    solution_en: "<b>1. Concept:</b><br>• The longest rod fits along the space diagonal of the cuboid.<br><br><b>2. Calculation:</b><br>• Diagonal = √(12² + 9² + 8²) = √(144 + 81 + 64) = √289 = <b>17 m</b>",
+    trick_hi: "दो बार पाइथागोरस त्रिक लगाएं: (9, 12 ➔ 15) और फिर (15, 8 ➔ 17 मी)!",
+    trick_en: "Double Pythagorean Triplet: (9, 12 ➔ 15) then (15, 8 ➔ 17 m)!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="20" y="18" width="310" height="78" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+      <text x="175" y="44" font-size="12" font-weight="800" fill="#92400e" text-anchor="middle">सबसे लंबी छड़ = √(L² + B² + H²)</text>
+      <text x="175" y="66" font-size="12" font-weight="800" fill="#b45309" text-anchor="middle">√(144 + 81 + 64) = √289</text>
+      <text x="175" y="87" font-size="14" font-weight="900" fill="#d97706" text-anchor="middle">सही उत्तर = 17 मीटर</text>
     </svg>`
   },
 
-  // Q8 Target Key: B (रतौंधी / Night Blindness)
+  // Q8 Target Key: D (60 सेमी³)
   {
     id: 8,
-    topic: "पोषण एवं विटामिन",
-    question_hi: "विटामिन A की कमी से कौन-सा रोग होता है?",
-    question_en: "Which disease is caused by the deficiency of Vitamin A?",
-    options_hi: ["(a) बेरी-बेरी", "(b) रतौंधी", "(c) स्कर्वी", "(d) रिकेट्स"],
-    options_en: ["(a) Beri-Beri", "(b) Night Blindness", "(c) Scurvy", "(d) Rickets"],
-    answer: "(b)",
-    formula_hi: "विटामिन A (रेटिनॉल) की कमी = रतौंधी (कम रोशनी में दिखाई न देना)",
-    formula_en: "Deficiency of Vitamin A (Retinol) = Night Blindness",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• <b>विटामिन A</b> हमारी आँखों की रोशनी के लिए अत्यंत आवश्यक है। इसकी कमी से <b>रतौंधी (Night Blindness)</b> नामक रोग हो जाता है, जिसमें रात या कम प्रकाश में स्पष्ट दिखाई नहीं देता।<br>• मुख्य स्रोत: गाजर, पपीता, आम, हरी पत्तेदार सब्जियाँ और दूध।",
-    solution_en: "<b>1. Key Fact:</b><br>• Deficiency of <b>Vitamin A</b> causes <b>Night Blindness</b>, where a person finds it difficult to see in dim light or at night.<br>• Rich sources: Carrots, papaya, mango, and green leafy vegetables.",
-    trick_hi: "A = आँख (रतौंधी) | B = बेरी-बेरी | C = स्कर्वी | D = रिकेट्स।",
-    trick_en: "Vit A = Eyes (Night Blindness) | Vit B = Beri-Beri | Vit C = Scurvy | Vit D = Rickets.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#92400e" text-anchor="middle">विटामिन A की कमी से होने वाला रोग</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#d97706" text-anchor="middle">👁️ रतौंधी (Night Blindness) • स्रोत: गाजर</text>
+    topic: "घन एवं घनाभ (Cube & Cuboid)",
+    question_hi: "एक घनाभ के तीन संलग्न फलकों (Adjacent Faces) के क्षेत्रफल क्रमशः 12 सेमी², 15 सेमी² और 20 सेमी² हैं। उस घनाभ का आयतन (Volume) कितना होगा?",
+    question_en: "The areas of three adjacent faces of a cuboid are 12 cm², 15 cm², and 20 cm² respectively. What is the volume of the cuboid?",
+    options_hi: ["(a) 45 सेमी³", "(b) 75 सेमी³", "(c) 80 सेमी³", "(d) 60 सेमी³"],
+    options_en: ["(a) 45 cm³", "(b) 75 cm³", "(c) 80 cm³", "(d) 60 cm³"],
+    answer: "(d)",
+    formula_hi: "यदि तीन संलग्न फलकों के क्षेत्रफल x, y, z हों, तो आयतन (V) = √(x × y × z)",
+    formula_en: "If adjacent face areas are x, y, z, then Volume (V) = √(x × y × z)",
+    solution_hi: "<b>1. समीकरण बनाना:</b><br>• माना घनाभ की भुजाएँ L, B, H हैं।<br>• LB = 12, BH = 15, HL = 20<br><br><b>2. तीनों समीकरणों का गुणा:</b><br>• (LB)(BH)(HL) = 12 × 15 × 20<br>• (LBH)² = 3600 ⇒ V² = 3600<br>• V = √3600 = <b>60 सेमी³</b>",
+    solution_en: "<b>1. Form Equations:</b><br>• LB = 12, BH = 15, HL = 20<br><br><b>2. Multiply All Three:</b><br>• (LBH)² = 12 × 15 × 20 = 3600<br>• Volume (V) = √3600 = <b>60 cm³</b>",
+    trick_hi: "तीनों क्षेत्रफलों को गुणा करके वर्गमूल निकालें: √(12 × 15 × 20) = √3600 = 60 सेमी³!",
+    trick_en: "Volume = √(x × y × z) = √(12 × 15 × 20) = √3600 = 60 cm³!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="20" y="18" width="310" height="78" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.8"/>
+      <text x="175" y="44" font-size="12" font-weight="800" fill="#3730a3" text-anchor="middle">LB = 12  |  BH = 15  |  HL = 20</text>
+      <text x="175" y="66" font-size="12" font-weight="800" fill="#4338ca" text-anchor="middle">V = √(12 × 15 × 20) = √3600</text>
+      <text x="175" y="87" font-size="14" font-weight="900" fill="#4f46e5" text-anchor="middle">घनाभ का आयतन = 60 सेमी³</text>
     </svg>`
   },
 
-  // Q9 Target Key: D (स्कर्वी / Scurvy)
+  // =======================================================================
+  // 💰 3. साधारण एवं चक्रवृद्धि ब्याज (SI & CI) [Q9 - Q12]
+  // =======================================================================
+
+  // Q9 Target Key: B (₹6,500)
   {
     id: 9,
-    topic: "पोषण एवं विटामिन",
-    question_hi: "विटामिन C की कमी से कौन-सा रोग होता है?",
-    question_en: "Which disease is caused by the deficiency of Vitamin C?",
-    options_hi: ["(a) घेंघा", "(b) रिकेट्स", "(c) रतौंधी", "(d) स्कर्वी"],
-    options_en: ["(a) Goitre", "(b) Rickets", "(c) Night Blindness", "(d) Scurvy"],
-    answer: "(d)",
-    formula_hi: "विटामिन C (एस्कॉर्बिक अम्ल) की कमी = स्कर्वी (मसूड़ों से खून आना)",
-    formula_en: "Deficiency of Vitamin C (Ascorbic Acid) = Scurvy (Bleeding gums)",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• <b>विटामिन C</b> की कमी से <b>स्कर्वी (Scurvy)</b> रोग होता है, जिसमें मसूड़ों में सूजन आ जाती है और खून निकलने लगता है।<br>• मुख्य स्रोत: आंवला, नींबू, संतरा और सभी खट्टे रसीले फल।",
-    solution_en: "<b>1. Key Fact:</b><br>• Deficiency of <b>Vitamin C</b> causes <b>Scurvy</b>, characterized by bleeding and swollen gums.<br>• Rich sources: Amla (Indian gooseberry), lemon, orange, and citrus fruits.",
-    trick_hi: "खट्टे फलों में विटामिन C मिलता है, जिसकी कमी से मसूड़ों का रोग 'स्कर्वी' होता है।",
-    trick_en: "Citrus fruits give Vitamin C and prevent Scurvy.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#fef2f2" stroke="#ef4444" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#991b1b" text-anchor="middle">विटामिन C की कमी से होने वाला रोग</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#dc2626" text-anchor="middle">🍋 स्कर्वी (Scurvy) • मुख्य स्रोत: आंवला व नींबू</text>
+    topic: "साधारण एवं चक्रवृद्धि ब्याज (SI & CI)",
+    question_hi: "किसी धनराशि पर 10% वार्षिक ब्याज की दर से 2 वर्षों के चक्रवृद्धि ब्याज (CI) और साधारण ब्याज (SI) का अंतर ₹65 है। वह मूलधन (Principal) कितना है?",
+    question_en: "The difference between Compound Interest (CI) and Simple Interest (SI) on a certain sum of money for 2 years at 10% per annum is ₹65. What is the principal amount?",
+    options_hi: ["(a) ₹6,000", "(b) ₹6,500", "(c) ₹7,500", "(d) ₹5,500"],
+    options_en: ["(a) ₹6,000", "(b) ₹6,500", "(c) ₹7,500", "(d) ₹5,500"],
+    answer: "(b)",
+    formula_hi: "2 वर्षों के लिए CI − SI = P × (R / 100)²",
+    formula_en: "For 2 years, CI − SI = P × (R / 100)²",
+    solution_hi: "<b>1. सूत्र का प्रयोग:</b><br>• 2 वर्षों का अंतर (D) = P × (R / 100)²<br><br><b>2. मान रखने पर:</b><br>• 65 = P × (10 / 100)² = P × (1 / 100)<br>• P = 65 × 100 = <b>₹6,500</b>",
+    solution_en: "<b>1. Apply 2-Year Difference Formula:</b><br>• 65 = P × (10 / 100)² = P / 100<br>• P = 65 × 100 = <b>₹6,500</b>",
+    trick_hi: "10% की दर से 2 वर्ष का CI − SI अंतर हमेशा मूलधन का 1% होता है ➔ 1% = ₹65 तो 100% = ₹6,500!",
+    trick_en: "At 10% for 2 yrs, CI − SI = 1% of P ➔ 1% = ₹65 ➔ 100% = ₹6,500!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="20" y="18" width="310" height="78" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
+      <text x="175" y="44" font-size="12" font-weight="800" fill="#065f46" text-anchor="middle">2 वर्ष अंतर सूत्र: D = P × (R/100)²</text>
+      <text x="175" y="66" font-size="12" font-weight="800" fill="#047857" text-anchor="middle">65 = P × (1/100)  ➔  1% = ₹65</text>
+      <text x="175" y="87" font-size="14" font-weight="900" fill="#059669" text-anchor="middle">मूलधन (P) = ₹6,500</text>
     </svg>`
   },
 
-  // Q10 Target Key: C (घेंघा / Goitre)
+  // Q10 Target Key: C (32 वर्ष)
   {
     id: 10,
-    topic: "पोषण एवं विटामिन",
-    question_hi: "आयोडीन की कमी से कौन-सा रोग होता है?",
-    question_en: "Which disease is caused by the deficiency of Iodine?",
-    options_hi: ["(a) एनीमिया", "(b) रिकेट्स", "(c) घेंघा", "(d) बेरी-बेरी"],
-    options_en: ["(a) Anaemia", "(b) Rickets", "(c) Goitre", "(d) Beri-Beri"],
+    topic: "साधारण एवं चक्रवृद्धि ब्याज (SI & CI)",
+    question_hi: "कोई धनराशि साधारण ब्याज की एक निश्चित दर से 8 वर्षों में स्वयं की दोगुनी हो जाती है। उसी दर से वह धनराशि कितने वर्षों में स्वयं की पाँच गुनी (5 times) हो जाएगी?",
+    question_en: "A sum of money doubles itself in 8 years at a certain rate of simple interest. In how many years will it become 5 times itself at the same rate?",
+    options_hi: ["(a) 24 वर्ष", "(b) 40 वर्ष", "(c) 32 वर्ष", "(d) 28 वर्ष"],
+    options_en: ["(a) 24 years", "(b) 40 years", "(c) 32 years", "(d) 28 years"],
     answer: "(c)",
-    formula_hi: "आयोडीन खनिज की कमी = घेंघा (Goitre / गलगंड) रोग",
-    formula_en: "Deficiency of Iodine mineral = Goitre (Swelling in neck thyroid gland)",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• हमारे भोजन में <b>आयोडीन (Iodine)</b> की कमी से गले की थायरॉइड ग्रंथि फूल जाती है, जिसे <b>घेंघा (Goitre)</b> या गलगंड रोग कहते हैं।<br>• इससे बचाव के लिए आयोडीन युक्त नमक का सेवन किया जाता है।",
-    solution_en: "<b>1. Key Fact:</b><br>• Deficiency of <b>Iodine</b> in the diet leads to enlargement of the thyroid gland in the neck, causing <b>Goitre</b>.",
-    trick_hi: "आयोडीन युक्त नमक खाएं, गले के 'घेंघा' रोग को दूर भगाएं!",
-    trick_en: "Iodized salt prevents Goitre.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#0369a1" text-anchor="middle">आयोडीन खनिज की कमी से होने वाला रोग</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#0284c7" text-anchor="middle">घेंघा (Goitre) — थायरॉइड ग्रंथि में सूजन</text>
+    formula_hi: "साधारण ब्याज में गुना-समय सूत्र: T₂ / T₁ = (n₂ − 1) / (n₁ − 1)",
+    formula_en: "Simple Interest Multiples Formula: T₂ / T₁ = (n₂ − 1) / (n₁ − 1)",
+    solution_hi: "<b>1. ब्याज की समझ:</b><br>• दोगुना होने का अर्थ है 1P ब्याज मिलने में 8 वर्ष लगते हैं।<br>• पाँच गुना होने का अर्थ है 4P ब्याज मिलना।<br><br><b>2. सूत्र द्वारा हल:</b><br>• T₂ = [(5 − 1) / (2 − 1)] × 8 = (4 / 1) × 8 = <b>32 वर्ष</b>",
+    solution_en: "<b>1. Logic:</b><br>• Doubling means earning 1P interest in 8 years.<br>• Becoming 5 times means earning 4P interest.<br><br><b>2. Calculation:</b><br>• T₂ = [(5 − 1) / (2 − 1)] × 8 = 4 × 8 = <b>32 years</b>",
+    trick_hi: "जितना गुना हो उसमें से 1 घटाएं (क्योंकि 1 गुना मूलधन है): 1 भाग ब्याज = 8 वर्ष ➔ 4 भाग ब्याज = 32 वर्ष!",
+    trick_en: "Subtract 1 for Principal: 1 part SI = 8 yrs ➔ 4 parts SI = 32 years!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="20" y="18" width="310" height="78" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.8"/>
+      <text x="175" y="44" font-size="12" font-weight="800" fill="#1e40af" text-anchor="middle">2 गुना (ब्याज = 1P) ➔ 8 वर्ष</text>
+      <text x="175" y="66" font-size="12" font-weight="800" fill="#1d4ed8" text-anchor="middle">5 गुना (ब्याज = 4P) ➔ 4 × 8 वर्ष</text>
+      <text x="175" y="87" font-size="14" font-weight="900" fill="#2563eb" text-anchor="middle">अतः अभीष्ट समय = 32 वर्ष</text>
     </svg>`
   },
 
-  // =======================================================================
-  // 🌿 3. पौधे एवं वनस्पति विज्ञान (Plants & Botany) [Q11 - Q15]
-  // =======================================================================
-
-  // Q11 Target Key: B (प्रकाश संश्लेषण / Photosynthesis)
+  // Q11 Target Key: A (₹2,522)
   {
     id: 11,
-    topic: "पौधे एवं वनस्पति विज्ञान",
-    question_hi: "पौधे अपना भोजन किस प्रक्रिया द्वारा बनाते हैं?",
-    question_en: "By which process do green plants prepare their own food?",
-    options_hi: ["(a) वाष्पोत्सर्जन", "(b) प्रकाश संश्लेषण", "(c) श्वसन", "(d) किण्वन"],
-    options_en: ["(a) Transpiration", "(b) Photosynthesis", "(c) Respiration", "(d) Fermentation"],
-    answer: "(b)",
-    formula_hi: "भोजन निर्माण की प्रक्रिया = प्रकाश संश्लेषण (सूर्य का प्रकाश + क्लोरोफिल + CO₂ + जल)",
-    formula_en: "Food preparation in green plants = Photosynthesis",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• हरे पौधे सूर्य के प्रकाश और क्लोरोफिल की उपस्थिति में कार्बन डाइऑक्साइड तथा जल की सहायता से अपना भोजन (ग्लूकोज) स्वयं बनाते हैं। इस प्रक्रिया को <b>प्रकाश संश्लेषण (Photosynthesis)</b> कहते हैं।<br>• इस प्रक्रिया में पौधे जीवनदायिनी <b>ऑक्सीजन गैस</b> मुक्त करते हैं।",
-    solution_en: "<b>1. Key Fact:</b><br>• Green plants synthesize their own food using sunlight, chlorophyll, carbon dioxide, and water through the process called <b>Photosynthesis</b>.",
-    trick_hi: "प्रकाश (सूर्य की रोशनी) की मदद से भोजन का संश्लेषण = प्रकाश संश्लेषण!",
-    trick_en: "Photo (Light) + Synthesis (Putting together) = Photosynthesis.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
-      <text x="175" y="45" font-size="11.5" font-weight="800" fill="#065f46" text-anchor="middle">CO₂ + जल + सूर्य का प्रकाश + क्लोरोफिल</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#059669" text-anchor="middle">🌿 प्रकाश संश्लेषण (Photosynthesis)</text>
+    topic: "साधारण एवं चक्रवृद्धि ब्याज (SI & CI)",
+    question_hi: "₹16,000 की धनराशि पर 10% वार्षिक ब्याज की दर से 1½ वर्ष का चक्रवृद्धि ब्याज कितना होगा, यदि ब्याज की गणना अर्धवार्षिक (Half-yearly) की जाती है?",
+    question_en: "What will be the compound interest on ₹16,000 for 1½ years at 10% per annum, if the interest is compounded half-yearly?",
+    options_hi: ["(a) ₹2,522", "(b) ₹2,400", "(c) ₹2,640", "(d) ₹2,500"],
+    options_en: ["(a) ₹2,522", "(b) ₹2,400", "(c) ₹2,640", "(d) ₹2,500"],
+    answer: "(a)",
+    formula_hi: "अर्धवार्षिक संयोजन: दर r = R / 2, समय n = 2T  |  A = P × (1 + r / 100)ⁿ",
+    formula_en: "Half-yearly compounding: r = R / 2, n = 2T  |  A = P × (1 + r / 100)ⁿ",
+    solution_hi: "<b>1. अर्धवार्षिक दर एवं समय:</b><br>• मूलधन (P) = ₹16,000<br>• अर्धवार्षिक दर (r) = 10% / 2 = 5% = 1/20<br>• छमाहियों की संख्या (n) = 1.5 × 2 = 3<br><br><b>2. मिश्रधन एवं चक्रवृद्धि ब्याज:</b><br>• A = 16000 × (21/20)³ = 16000 × (9261 / 8000) = 2 × 9261 = ₹18,522<br>• CI = 18522 − 16000 = <b>₹2,522</b>",
+    solution_en: "<b>1. Half-Yearly Parameters:</b><br>• Rate r = 5% = 1/20, Time n = 3 half-years.<br><br><b>2. Amount & CI:</b><br>• A = 16000 × (21/20)³ = 16000 × (9261 / 8000) = ₹18,522<br>• CI = 18522 − 16000 = <b>₹2,522</b>",
+    trick_hi: "5% = 1/20 ➔ 3 छमाही का अनुपात 20³ : 21³ = 8000 : 9261 (ब्याज = 1261); चूँकि 8000×2 = 16000, अतः CI = 1261×2 = ₹2,522!",
+    trick_en: "Ratio 20³ : 21³ = 8000 : 9261 (CI = 1261 parts) ➔ ×2 gives CI = ₹2,522!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="20" y="18" width="310" height="78" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+      <text x="175" y="44" font-size="12" font-weight="800" fill="#92400e" text-anchor="middle">अर्धवार्षिक: r = 5% (1/20)  |  n = 3 छमाही</text>
+      <text x="175" y="66" font-size="12" font-weight="800" fill="#b45309" text-anchor="middle">A = 16000 × (9261 / 8000) = ₹18,522</text>
+      <text x="175" y="87" font-size="14" font-weight="900" fill="#d97706" text-anchor="middle">चक्रवृद्धि ब्याज (CI) = ₹2,522</text>
     </svg>`
   },
 
-  // Q12 Target Key: A (क्लोरोफिल / Chlorophyll)
+  // Q12 Target Key: D (12 वर्ष)
   {
     id: 12,
-    topic: "पौधे एवं वनस्पति विज्ञान",
-    question_hi: "पौधों में हरा रंग किसके कारण होता है?",
-    question_en: "Due to which pigment do plant leaves appear green?",
-    options_hi: ["(a) क्लोरोफिल", "(b) हीमोग्लोबिन", "(c) कैरोटीन", "(d) जाइलम"],
-    options_en: ["(a) Chlorophyll", "(b) Haemoglobin", "(c) Carotene", "(d) Xylem"],
-    answer: "(a)",
-    formula_hi: "पत्तियों का हरा वर्णक = क्लोरोफिल (पर्णहरित)",
-    formula_en: "Green pigment in leaves = Chlorophyll",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• पेड़-पौधों की पत्तियों का हरा रंग उनमें उपस्थित हरे वर्णक <b>क्लोरोफिल (Chlorophyll / पर्णहरित)</b> के कारण होता है।<br>• क्लोरोफिल सूर्य की प्रकाश ऊर्जा को ग्रहण करने में मुख्य भूमिका निभाता है।",
-    solution_en: "<b>1. Key Fact:</b><br>• Leaves are green due to the presence of a green pigment called <b>Chlorophyll</b> inside chloroplasts, which traps solar energy for photosynthesis.",
-    trick_hi: "खून का लाल रंग 'हीमोग्लोबिन' से और पत्तियों का हरा रंग 'क्लोरोफिल' से होता है!",
-    trick_en: "Red Blood = Haemoglobin | Green Leaf = Chlorophyll.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#15803d" text-anchor="middle">पौधों की पत्तियों में हरा रंग</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#16a34a" text-anchor="middle">🍃 क्लोरोफिल (Chlorophyll / पर्णहरित)</text>
+    topic: "साधारण एवं चक्रवृद्धि ब्याज (SI & CI)",
+    question_hi: "चक्रवृद्धि ब्याज पर निवेश की गई कोई धनराशि 4 वर्षों में स्वयं की 3 गुनी हो जाती है। उसी ब्याज दर पर यह धनराशि कितने वर्षों में स्वयं की 27 गुनी हो जाएगी?",
+    question_en: "A sum of money invested at compound interest becomes 3 times itself in 4 years. In how many years will it become 27 times itself at the same rate?",
+    options_hi: ["(a) 16 वर्ष", "(b) 18 वर्ष", "(c) 9 वर्ष", "(d) 12 वर्ष"],
+    options_en: ["(a) 16 years", "(b) 18 years", "(c) 9 years", "(d) 12 years"],
+    answer: "(d)",
+    formula_hi: "चक्रवृद्धि ब्याज में यदि t वर्ष में n गुना, तो (k × t) वर्ष में nᵏ गुना हो जाता है",
+    formula_en: "In CI, if sum becomes n times in t years, it becomes nᵏ times in (k × t) years",
+    solution_hi: "<b>1. घात संबंध स्थापित करना:</b><br>• 4 वर्ष में धनराशि = 3¹ गुनी होती है।<br>• हमें इसे 27 गुनी करना है, और 27 = 3³ होता है।<br><br><b>2. अभीष्ट समय:</b><br>• चूँकि घात k = 3 है, अतः समय = 4 × 3 = <b>12 वर्ष</b>",
+    solution_en: "<b>1. Power Relation:</b><br>• In 4 years, sum becomes 3¹ times.<br>• Target is 27 = 3³ times (power k = 3).<br><br><b>2. Required Time:</b><br>• Time = 4 × 3 = <b>12 years</b>",
+    trick_hi: "चक्रवृद्धि ब्याज में समय जुड़ता है और राशि गुणा होती है: 0yr(1x) ➔ 4yr(3x) ➔ 8yr(9x) ➔ 12yr(27x)!",
+    trick_en: "CI grows exponentially: 4yr(3x) ➔ 8yr(9x) ➔ 12yr(27x)!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="18" y="25" width="64" height="44" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+      <text x="50" y="51" font-size="11.5" font-weight="800" fill="#334155" text-anchor="middle">1x (0 yr)</text>
+      <text x="93" y="51" font-size="12" font-weight="900" fill="#2563eb" text-anchor="middle">➔</text>
+      <rect x="104" y="25" width="64" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+      <text x="136" y="51" font-size="11.5" font-weight="800" fill="#1e40af" text-anchor="middle">3x (4 yr)</text>
+      <text x="179" y="51" font-size="12" font-weight="900" fill="#2563eb" text-anchor="middle">➔</text>
+      <rect x="190" y="25" width="64" height="44" rx="8" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.6"/>
+      <text x="222" y="51" font-size="11.5" font-weight="800" fill="#1e40af" text-anchor="middle">9x (8 yr)</text>
+      <text x="265" y="51" font-size="12" font-weight="900" fill="#059669" text-anchor="middle">➔</text>
+      <rect x="276" y="25" width="62" height="44" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+      <text x="307" y="51" font-size="11.5" font-weight="900" fill="#166534" text-anchor="middle">27x (12y)</text>
+      <text x="175" y="96" font-size="12" font-weight="900" fill="#065f46" text-anchor="middle">प्रत्येक 4 वर्ष में 3 गुना ➔ कुल 12 वर्ष</text>
     </svg>`
   },
 
-  // Q13 Target Key: C (जाइलम / Xylem)
+  // =======================================================================
+  // 🛍️ 4. लाभ एवं हानि (Profit & Loss) [Q13 - Q16]
+  // =======================================================================
+
+  // Q13 Target Key: B (1% हानि)
   {
     id: 13,
-    topic: "पौधे एवं वनस्पति विज्ञान",
-    question_hi: "पौधों में जल एवं खनिजों का परिवहन कौन करता है?",
-    question_en: "Which tissue transports water and minerals in plants?",
-    options_hi: ["(a) फ्लोएम", "(b) रंध्र", "(c) जाइलम", "(d) क्लोरोप्लास्ट"],
-    options_en: ["(a) Phloem", "(b) Stomata", "(c) Xylem", "(d) Chloroplast"],
-    answer: "(c)",
-    formula_hi: "जड़ों से पत्तियों तक जल एवं खनिज का संवहन = जाइलम (Xylem)",
-    formula_en: "Conduction of Water & Minerals from roots = Xylem",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• पौधों में जड़ों द्वारा अवशोषित जल एवं खनिज लवणों को पौधे के सभी भागों और पत्तियों तक पहुँचाने का कार्य <b>जाइलम (Xylem)</b> ऊतक करता है।",
-    solution_en: "<b>1. Key Fact:</b><br>• <b>Xylem</b> is the vascular tissue responsible for transporting water and dissolved minerals upward from the roots to the leaves.",
-    trick_hi: "'ज' से जल और 'ज' से जाइलम (Xylem) — कभी नहीं भूलेगा!",
-    trick_en: "'J' for Jal (Water) = 'J' for Xylem (जाइलम)!",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#0369a1" text-anchor="middle">पौधों में जल (Water) एवं खनिजों का परिवहन</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#0284c7" text-anchor="middle">💧 जाइलम (Xylem) — जड़ों से पत्तियों तक</text>
+    topic: "लाभ एवं हानि (Profit & Loss)",
+    question_hi: "एक व्यापारी ने दो साइकिलें प्रत्येक को ₹9,900 में बेचा। पहली साइकिल पर उसे 10% का लाभ हुआ तथा दूसरी साइकिल पर 10% की हानि हुई। इस पूरे सौदे में उसे कुल कितने प्रतिशत लाभ या हानि हुई?",
+    question_en: "A trader sold two bicycles for ₹9,900 each. On the first he gained 10% and on the second he lost 10%. What was his overall gain or loss percentage in the entire transaction?",
+    options_hi: ["(a) न लाभ न हानि", "(b) 1% हानि", "(c) 1% लाभ", "(d) 2% हानि"],
+    options_en: ["(a) No profit, no loss", "(b) 1% Loss", "(c) 1% Profit", "(d) 2% Loss"],
+    answer: "(b)",
+    formula_hi: "समान विक्रय मूल्य (SP) व समान लाभ/हानि x% पर सदैव हानि = (x² / 100)%",
+    formula_en: "Same SP with equal x% profit & loss always yields Loss = (x² / 100)%",
+    solution_hi: "<b>1. दोनों साइकिलों का क्रय मूल्य (CP):</b><br>• पहली का CP = 9900 / 1.10 = ₹9,000<br>• दूसरी का CP = 9900 / 0.90 = ₹11,000<br>• कुल CP = 9000 + 11000 = ₹20,000<br><br><b>2. कुल हानि प्रतिशत:</b><br>• कुल SP = 9900 + 9900 = ₹19,800<br>• हानि = 20000 − 19800 = ₹200<br>• हानि % = (200 / 20000) × 100 = <b>1% हानि</b>",
+    solution_en: "<b>1. Total CP & SP:</b><br>• CP₁ = ₹9,000, CP₂ = ₹11,000 ⇒ Total CP = ₹20,000<br>• Total SP = 2 × 9900 = ₹19,800<br><br><b>2. Loss Percentage:</b><br>• Loss% = (200 / 20000) × 100 = <b>1% Loss</b>",
+    trick_hi: "विक्रय मूल्य समान हो तो मूल्य ₹9,900 को भूल जाइए! सीधे लगाएं: x²/100 % हानि = 10²/100 = 1% हानि!",
+    trick_en: "Ignore SP! Direct shortcut: Always Loss = x²/100 % = 10²/100 = 1% Loss!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="20" y="18" width="310" height="78" rx="10" fill="#fef2f2" stroke="#ef4444" stroke-width="1.8"/>
+      <text x="175" y="44" font-size="12" font-weight="800" fill="#991b1b" text-anchor="middle">समान SP  |  +10% लाभ एवं −10% हानि</text>
+      <text x="175" y="66" font-size="12" font-weight="800" fill="#b91c1c" text-anchor="middle">कुल हानि % = x² / 100 = 100 / 100</text>
+      <text x="175" y="87" font-size="14" font-weight="900" fill="#dc2626" text-anchor="middle">सदैव हानि = 1% हानि</text>
     </svg>`
   },
 
-  // Q14 Target Key: D (फ्लोएम / Phloem)
+  // Q14 Target Key: C (25%)
   {
     id: 14,
-    topic: "पौधे एवं वनस्पति विज्ञान",
-    question_hi: "पौधों में बने भोजन का परिवहन कौन करता है?",
-    question_en: "Which vascular tissue transports prepared food in plants?",
-    options_hi: ["(a) जाइलम", "(b) जड़", "(c) तना", "(d) फ्लोएम"],
-    options_en: ["(a) Xylem", "(b) Root", "(c) Stem", "(d) Phloem"],
-    answer: "(d)",
-    formula_hi: "पत्तियों में बने भोजन (Food) का संवहन = फ्लोएम (Phloem)",
-    formula_en: "Translocation of prepared Food from leaves = Phloem",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• पत्तियों में प्रकाश संश्लेषण द्वारा निर्मित भोजन को पौधे के अन्य सभी भागों तक पहुँचाने का कार्य <b>फ्लोएम (Phloem)</b> ऊतक करता है।",
-    solution_en: "<b>1. Key Fact:</b><br>• <b>Phloem</b> transports the food (glucose/sucrose) synthesized in the leaves to all other parts of the plant.",
-    trick_hi: "'फ' से फल/फूड (भोजन) और 'फ' से फ्लोएम (Phloem)!",
-    trick_en: "'Ph' for Phloem = 'F' for Food transport!",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#92400e" text-anchor="middle">पौधों में बने भोजन (Food) का परिवहन</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#b45309" text-anchor="middle">🌾 फ्लोएम (Phloem) — पत्तियों से सभी अंगों तक</text>
+    topic: "लाभ एवं हानि (Profit & Loss)",
+    question_hi: "यदि 15 वस्तुओं का क्रय मूल्य (CP), 12 वस्तुओं के विक्रय मूल्य (SP) के बराबर है, तो प्रतिशत लाभ कितना होगा?",
+    question_en: "If the Cost Price (CP) of 15 articles is equal to the Selling Price (SP) of 12 articles, what is the profit percentage?",
+    options_hi: ["(a) 20%", "(b) 30%", "(c) 25%", "(d) 15%"],
+    options_en: ["(a) 20%", "(b) 30%", "(c) 25%", "(d) 15%"],
+    answer: "(c)",
+    formula_hi: "यदि x × CP = y × SP, तो लाभ/हानि % = [(x − y) / y] × 100",
+    formula_en: "If x × CP = y × SP, then Profit/Loss % = [(x − y) / y] × 100",
+    solution_hi: "<b>1. अनुपात निकालना:</b><br>• प्रश्नानुसार, 15 × CP = 12 × SP<br>• SP / CP = 15 / 12 = 5 / 4<br><br><b>2. लाभ प्रतिशत:</b><br>• यहाँ CP = 4 इकाई और SP = 5 इकाई है, अतः लाभ = 1 इकाई।<br>• लाभ % = (1 / 4) × 100 = <b>25%</b>",
+    solution_en: "<b>1. Ratio Method:</b><br>• 15 × CP = 12 × SP ⇒ SP / CP = 15 / 12 = 5 / 4<br><br><b>2. Profit Percentage:</b><br>• Profit% = [(5 − 4) / 4] × 100 = <b>25%</b>",
+    trick_hi: "अंतर को हमेशा SP वाली संख्या (12) से भाग दें: (15 − 12) / 12 × 100 = 3/12 × 100 = 25%!",
+    trick_en: "Divide difference by SP quantity: (15 − 12) / 12 × 100 = 25%!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="20" y="18" width="310" height="78" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
+      <text x="175" y="44" font-size="12" font-weight="800" fill="#065f46" text-anchor="middle">15 × CP = 12 × SP  ➔  CP : SP = 4 : 5</text>
+      <text x="175" y="66" font-size="12" font-weight="800" fill="#047857" text-anchor="middle">लाभ = 1 इकाई (4 पर)</text>
+      <text x="175" y="87" font-size="14" font-weight="900" fill="#059669" text-anchor="middle">लाभ प्रतिशत = (1 / 4) × 100 = 25%</text>
     </svg>`
   },
 
-  // Q15 Target Key: B (रंध्र / Stomata)
+  // Q15 Target Key: A (50%)
   {
     id: 15,
-    topic: "पौधे एवं वनस्पति विज्ञान",
-    question_hi: "पत्तियों में गैसों का आदान-प्रदान किसके द्वारा होता है?",
-    question_en: "Through which tiny pores does the exchange of gases take place in plant leaves?",
-    options_hi: ["(a) शिराओं द्वारा", "(b) रंध्र (Stomata)", "(c) छाल द्वारा", "(d) मूलरोम द्वारा"],
-    options_en: ["(a) Veins", "(b) Stomata", "(c) Bark", "(d) Root hairs"],
-    answer: "(b)",
-    formula_hi: "पत्तियों में गैसों का विनिमय एवं वाष्पोत्सर्जन = रंध्र (Stomata)",
-    formula_en: "Gaseous exchange and transpiration in leaves = Stomata",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• पत्तियों की सतह पर पाए जाने वाले अत्यंत सूक्ष्म छिद्रों को <b>रंध्र (Stomata)</b> कहते हैं।<br>• इन्हीं रंध्रों के माध्यम से पौधे कार्बन डाइऑक्साइड ग्रहण करते हैं और ऑक्सीजन बाहर छोड़ते हैं।",
-    solution_en: "<b>1. Key Fact:</b><br>• <b>Stomata</b> are tiny pores on the surface of leaves guarded by guard cells that control gas exchange ($CO_2$ and $O_2$) and transpiration.",
-    trick_hi: "पत्तियों की नाक 'रंध्र (Stomata)' होती है जिससे पौधे साँस लेते हैं।",
-    trick_en: "Stomata are the tiny breathing pores on plant leaves.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#065f46" text-anchor="middle">पत्तियों में गैसों (CO₂ व O₂) का आदान-प्रदान</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#059669" text-anchor="middle">रंध्र (Stomata) — सूक्ष्म छिद्र</text>
+    topic: "लाभ एवं हानि (Profit & Loss)",
+    question_hi: "एक दुकानदार किसी वस्तु पर क्रय मूल्य से कितने प्रतिशत अधिक मूल्य अंकित करे कि 20% की छूट (Discount) देने के बाद भी उसे 20% का लाभ हो?",
+    question_en: "By what percentage above the cost price should a shopkeeper mark his goods so that even after giving a 20% discount, he makes a profit of 20%?",
+    options_hi: ["(a) 50%", "(b) 40%", "(c) 45%", "(d) 60%"],
+    options_en: ["(a) 50%", "(b) 40%", "(c) 45%", "(d) 60%"],
+    answer: "(a)",
+    formula_hi: "गोल्डन अनुपात सूत्र: CP / MP = (100 − D%) / (100 + P%)",
+    formula_en: "Golden Ratio Formula: CP / MP = (100 − D%) / (100 + P%)",
+    solution_hi: "<b>1. CP और MP का अनुपात:</b><br>• CP : MP = (100 − D%) : (100 + P%)<br>• CP : MP = (100 − 20) : (100 + 20) = 80 : 120 = 2 : 3<br><br><b>2. अंकित मूल्य में वृद्धि प्रतिशत:</b><br>• वृद्धि = 3 − 2 = 1 इकाई (CP = 2 पर)<br>• प्रतिशत वृद्धि = (1 / 2) × 100 = <b>50%</b>",
+    solution_en: "<b>1. CP to MP Ratio:</b><br>• CP / MP = (100 − 20) / (100 + 20) = 80 / 120 = 2 / 3<br><br><b>2. Markup Percentage:</b><br>• Markup% = [(3 − 2) / 2] × 100 = <b>50%</b>",
+    trick_hi: "गोल्डन रूल: CP = (100 − D) = 80 और MP = (100 + P) = 120 ➔ 80 से 120 यानी 40 अधिक = 50%!",
+    trick_en: "CP = 100 − 20 = 80, MP = 100 + 20 = 120 ➔ Markup = (40/80) × 100 = 50%!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="20" y="18" width="310" height="78" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.8"/>
+      <text x="175" y="44" font-size="12" font-weight="800" fill="#3730a3" text-anchor="middle">CP = (100 − 20) = 80  |  MP = (100 + 20) = 120</text>
+      <text x="175" y="66" font-size="12" font-weight="800" fill="#4338ca" text-anchor="middle">अधिक अंकित मूल्य = 120 − 80 = 40</text>
+      <text x="175" y="87" font-size="14" font-weight="900" fill="#4f46e5" text-anchor="middle">प्रतिशत वृद्धि = (40 / 80) × 100 = 50%</text>
     </svg>`
   },
 
-  // =======================================================================
-  // 🐋 4. पशु जगत एवं जीव विज्ञान (Animal Kingdom & Biology) [Q16 - Q20]
-  // =======================================================================
-
-  // Q16 Target Key: A (नीली व्हेल / Blue Whale)
+  // Q16 Target Key: D (25%)
   {
     id: 16,
-    topic: "पशु जगत एवं जीव विज्ञान",
-    question_hi: "विश्व का सबसे बड़ा स्तनधारी कौन-सा है?",
-    question_en: "Which is the largest mammal in the world?",
-    options_hi: ["(a) नीली व्हेल", "(b) अफ्रीकी हाथी", "(c) जिराफ", "(d) सफेद शार्क"],
-    options_en: ["(a) Blue Whale", "(b) African Elephant", "(c) Giraffe", "(d) White Shark"],
-    answer: "(a)",
-    formula_hi: "पृथ्वी का सबसे विशाल जीव एवं सबसे बड़ा स्तनधारी = नीली व्हेल (Blue Whale)",
-    formula_en: "Largest mammal on Earth = Blue Whale",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• <b>नीली व्हेल (Blue Whale)</b> पूरी पृथ्वी का सबसे बड़ा जंतु और सबसे बड़ा स्तनधारी (Mammal) जीव है।<br>• स्थल (जमीन) पर पाया जाने वाला सबसे बड़ा स्तनधारी 'अफ्रीकी हाथी' है।",
-    solution_en: "<b>1. Key Fact:</b><br>• The <b>Blue Whale</b> is the largest mammal and the largest animal ever known to have lived on Earth.",
-    trick_hi: "विश्व का सबसे बड़ा स्तनधारी = नीली व्हेल | जमीन का सबसे बड़ा स्तनधारी = हाथी।",
-    trick_en: "Largest Mammal overall = Blue Whale | Largest Land Mammal = Elephant.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#1e40af" text-anchor="middle">विश्व का सबसे विशाल स्तनधारी जीव</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#2563eb" text-anchor="middle">🐋 नीली व्हेल (Blue Whale)</text>
+    topic: "लाभ एवं हानि (Profit & Loss)",
+    question_hi: "एक बेईमान दुकानदार अपने सामान को क्रय मूल्य पर बेचने का दावा करता है, परंतु 1 किग्रा (1000 ग्राम) के स्थान पर केवल 800 ग्राम के बाट का प्रयोग करता है। उसका वास्तविक लाभ प्रतिशत क्या है?",
+    question_en: "A dishonest shopkeeper professes to sell his goods at cost price, but uses a false weight of 800 g instead of 1 kg (1000 g). What is his actual profit percentage?",
+    options_hi: ["(a) 20%", "(b) 22.5%", "(c) 18%", "(d) 25%"],
+    options_en: ["(a) 20%", "(b) 22.5%", "(c) 18%", "(d) 25%"],
+    answer: "(d)",
+    formula_hi: "बेईमान दुकानदार का लाभ % = (त्रुटि / तौला गया गलत भार) × 100",
+    formula_en: "Profit % = (Error in Weight / False Weight Used) × 100",
+    solution_hi: "<b>1. भार में त्रुटि:</b><br>• सही भार = 1000 ग्राम, दिया गया भार = 800 ग्राम<br>• दुकानदार की बचत (त्रुटि) = 1000 − 800 = 200 ग्राम<br><br><b>2. वास्तविक लाभ प्रतिशत:</b><br>• दुकानदार की जेब से केवल 800 ग्राम सामान गया है।<br>• लाभ % = (200 / 800) × 100 = (1 / 4) × 100 = <b>25%</b>",
+    solution_en: "<b>1. Weight Saved:</b><br>• Error = 1000 − 800 = 200 g<br><br><b>2. Actual Profit%:</b><br>• Shopkeeper invests only 800 g, so Profit% = (200 / 800) × 100 = <b>25%</b>",
+    trick_hi: "नीचे हमेशा वह भार रखें जो दुकानदार ने वास्तव में दिया (800g): (200 / 800) × 100 = 25%!",
+    trick_en: "Always divide error by weight actually given (800g): (200 / 800) × 100 = 25%!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="20" y="18" width="310" height="78" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.8"/>
+      <text x="175" y="44" font-size="12" font-weight="800" fill="#92400e" text-anchor="middle">सही भार = 1000g  |  दिया गया भार = 800g</text>
+      <text x="175" y="66" font-size="12" font-weight="800" fill="#b45309" text-anchor="middle">बचत (त्रुटि) = 200g (800g की लागत पर)</text>
+      <text x="175" y="87" font-size="14" font-weight="900" fill="#d97706" text-anchor="middle">वास्तविक लाभ = (200 / 800) × 100 = 25%</text>
     </svg>`
   },
 
-  // Q17 Target Key: C (प्लैटिपस / Platypus)
+  // =======================================================================
+  // 📊 5. प्रतिशत (Percentage) [Q17 - Q19]
+  // =======================================================================
+
+  // Q17 Target Key: B (500)
   {
     id: 17,
-    topic: "पशु जगत एवं जीव विज्ञान",
-    question_hi: "कौन-सा स्तनधारी अंडे देता है?",
-    question_en: "Which of the following mammals lays eggs?",
-    options_hi: ["(a) कंगारू", "(b) चमगादड़", "(c) प्लैटिपस", "(d) डॉल्फिन"],
-    options_en: ["(a) Kangaroo", "(b) Bat", "(c) Platypus", "(d) Dolphin"],
-    answer: "(c)",
-    formula_hi: "अंडे देने वाला स्तनधारी (Monotreme) = प्लैटिपस (Platypus) एवं एकिडना",
-    formula_en: "Egg-laying Mammal = Platypus",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• सामान्यतः स्तनधारी जीव सीधे बच्चे को जन्म देते हैं, परंतु <b>प्लैटिपस (Platypus)</b> एक ऐसा अनोखा स्तनधारी है जो <b>अंडे देता है</b> और अपने बच्चों को दूध भी पिलाता है।",
-    solution_en: "<b>1. Key Fact:</b><br>• While most mammals give birth to young ones, the <b>Platypus</b> (duck-billed platypus) is an egg-laying mammal (monotreme).",
-    trick_hi: "बतख जैसी चोंच वाला 'प्लैटिपस' अंडे देने वाला अनोखा स्तनधारी है!",
-    trick_en: "Platypus is a mammal that lays eggs.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#92400e" text-anchor="middle">अंडे देने वाला एकमात्र प्रमुख स्तनधारी</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#b45309" text-anchor="middle">🥚 प्लैटिपस (Platypus)</text>
+    topic: "प्रतिशत (Percentage)",
+    question_hi: "एक परीक्षा में एक छात्र 32% अंक प्राप्त करता है और 24 अंकों से अनुत्तीर्ण (Fail) हो जाता है। दूसरा छात्र 44% अंक प्राप्त करता है जो उत्तीर्णांक से 36 अंक अधिक हैं। परीक्षा का पूर्णांक (Maximum Marks) कितना है?",
+    question_en: "In an examination, a student scores 32% marks and fails by 24 marks. Another student scores 44% marks, which is 36 marks more than the passing marks. What are the maximum marks of the exam?",
+    options_hi: ["(a) 450", "(b) 500", "(c) 600", "(d) 550"],
+    options_en: ["(a) 450", "(b) 500", "(c) 600", "(d) 550"],
+    answer: "(b)",
+    formula_hi: "प्रतिशत का अंतर = अंकों का योग (जब एक कम और एक अधिक हो)",
+    formula_en: "Difference in % = Sum of Marks (one short & one excess)",
+    solution_hi: "<b>1. उत्तीर्णांक (Passing Marks) की तुलना:</b><br>• माना परीक्षा का पूर्णांक = x है।<br>• x का 32% + 24 = x का 44% − 36<br><br><b>2. गणना:</b><br>• x का (44% − 32%) = 24 + 36<br>• x का 12% = 60<br>• 1% = 5 ⇒ 100% = <b>500</b>",
+    solution_en: "<b>1. Equating Passing Marks:</b><br>• 32% of x + 24 = 44% of x − 36<br><br><b>2. Solving for Maximum Marks (x):</b><br>• 12% of x = 60 ⇒ 1% = 5 ⇒ 100% = <b>500</b>",
+    trick_hi: "एक फेल (−24) और एक पास से ज्यादा (+36) हो तो अंक जोड़ें और % घटाएं: 12% = 60 ➔ 100% = 500!",
+    trick_en: "Subtract percentages, add fail/excess marks: 12% = 60 ➔ 100% = 500!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <line x1="40" y1="55" x2="310" y2="55" stroke="#64748b" stroke-width="2.5"/>
+      <circle cx="80" cy="55" r="6" fill="#ef4444"/>
+      <circle cx="175" cy="55" r="6" fill="#0f172a"/>
+      <circle cx="275" cy="55" r="6" fill="#10b981"/>
+      <text x="80" y="38" font-size="11" font-weight="800" fill="#dc2626" text-anchor="middle">32% (−24)</text>
+      <text x="175" y="38" font-size="11" font-weight="800" fill="#0f172a" text-anchor="middle">उत्तीर्णांक</text>
+      <text x="275" y="38" font-size="11" font-weight="800" fill="#059669" text-anchor="middle">44% (+36)</text>
+      <text x="175" y="88" font-size="12.5" font-weight="900" fill="#1e40af" text-anchor="middle">अंतर: 12% = 60 अंक ➔ पूर्णांक (100%) = 500</text>
     </svg>`
   },
 
-  // Q18 Target Key: B (गलफड़ों से / Gills)
+  // Q18 Target Key: C (20%)
   {
     id: 18,
-    topic: "पशु जगत एवं जीव विज्ञान",
-    question_hi: "मछलियाँ किस अंग से साँस लेती हैं?",
-    question_en: "Through which organ do fishes breathe in water?",
-    options_hi: ["(a) फेफड़ों से", "(b) गलफड़ों से", "(c) त्वचा से", "(d) पंखों से"],
-    options_en: ["(a) Lungs", "(b) Gills", "(c) Skin", "(d) Fins"],
-    answer: "(b)",
-    formula_hi: "मछलियों का श्वसन अंग = गलफड़े (Gills / क्लोम)",
-    formula_en: "Respiratory organ of fishes = Gills",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• मछलियाँ जल में घुली हुई ऑक्सीजन को अपने <b>गलफड़ों (Gills / क्लोम)</b> की सहायता से ग्रहण करके साँस लेती हैं।",
-    solution_en: "<b>1. Key Fact:</b><br>• Fishes have specialized respiratory organs called <b>Gills</b> that extract dissolved oxygen from water.",
-    trick_hi: "मछली अपने 'गलफड़ों (Gills)' से पानी में घुली ऑक्सीजन लेती है और 'पंखों (Fins)' से तैरती है।",
-    trick_en: "Fishes breathe with Gills and swim with Fins.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#0369a1" text-anchor="middle">मछलियों में जलीय श्वसन का मुख्य अंग</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#0284c7" text-anchor="middle">🐟 गलफड़ों से (Gills / क्लोम)</text>
+    topic: "प्रतिशत (Percentage)",
+    question_hi: "यदि चीनी के मूल्य में 25% की वृद्धि हो जाए, तो एक गृहिणी को चीनी की खपत में कितने प्रतिशत की कमी करनी चाहिए ताकि उसका कुल खर्च अपरिवर्तित (समान) रहे?",
+    question_en: "If the price of sugar increases by 25%, by what percentage must a household reduce its consumption so that the total expenditure remains unchanged?",
+    options_hi: ["(a) 25%", "(b) 15%", "(c) 20%", "(d) 16.67%"],
+    options_en: ["(a) 25%", "(b) 15%", "(c) 20%", "(d) 16.67%"],
+    answer: "(c)",
+    formula_hi: "खपत में आवश्यक कमी % = [R / (100 + R)] × 100",
+    formula_en: "Required Reduction % = [R / (100 + R)] × 100",
+    solution_hi: "<b>1. अनुपात विधि:</b><br>• मूल्य में 25% वृद्धि: 100 ➔ 125 (अर्थात् 4 ➔ 5)<br>• खर्च समान रखने के लिए खपत का अनुपात उल्टा होगा: 5 ➔ 4<br><br><b>2. खपत में कमी प्रतिशत:</b><br>• कमी = 5 − 4 = 1 (5 पर)<br>• कमी % = (1 / 5) × 100 = <b>20%</b>",
+    solution_en: "<b>1. Formula Method:</b><br>• Reduction% = [25 / (100 + 25)] × 100 = (25 / 125) × 100 = <b>20%</b>",
+    trick_hi: "भिन्न ट्रिक: मूल्य +1/4 बढ़े तो खपत −1/(4+1) = −1/5 (यानी 20%) कम करनी होगी!",
+    trick_en: "Fraction Trick: +1/4 increase requires −1/5 (= 20%) reduction!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="20" y="18" width="310" height="78" rx="10" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.8"/>
+      <text x="175" y="44" font-size="12" font-weight="800" fill="#0369a1" text-anchor="middle">मूल्य अनुपात: 4 ➔ 5  |  खपत अनुपात: 5 ➔ 4</text>
+      <text x="175" y="66" font-size="12" font-weight="800" fill="#0284c7" text-anchor="middle">कमी % = [25 / (100 + 25)] × 100</text>
+      <text x="175" y="87" font-size="14" font-weight="900" fill="#0369a1" text-anchor="middle">खपत में आवश्यक कमी = 20%</text>
     </svg>`
   },
 
-  // Q19 Target Key: D (उभयचर / Amphibian)
+  // Q19 Target Key: A (20,000)
   {
     id: 19,
-    topic: "पशु जगत एवं जीव विज्ञान",
-    question_hi: "मेंढक किस वर्ग का जीव है?",
-    question_en: "To which class of animals does a frog belong?",
-    options_hi: ["(a) सरीसृप", "(b) स्तनधारी", "(c) मत्स्य", "(d) उभयचर"],
-    options_en: ["(a) Reptile", "(b) Mammal", "(c) Pisces", "(d) Amphibian"],
-    answer: "(d)",
-    formula_hi: "जल और थल दोनों पर रहने वाले जीव = उभयचर (Amphibian)",
-    formula_en: "Animals living both on land and in water = Amphibians",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• <b>मेंढक (Frog)</b> जल और स्थल (जमीन) दोनों पर जीवित रह सकता है, इसलिए यह <b>उभयचर (Amphibian)</b> वर्ग का जीव है।<br>• यह पानी में नम त्वचा से और जमीन पर फेफड़ों से साँस लेता है।",
-    solution_en: "<b>1. Key Fact:</b><br>• A frog can live both in water and on land, so it belongs to the class <b>Amphibia (Amphibian)</b>.",
-    trick_hi: "'उभय' का अर्थ है 'दोनों' (जल + थल) — मेंढक उभयचर है!",
-    trick_en: "Amphi (Both: Land + Water) = Amphibian (Frog).",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#065f46" text-anchor="middle">जल एवं थल दोनों में निवास करने वाला जीव</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#059669" text-anchor="middle">🐸 मेंढक = उभयचर (Amphibian)</text>
+    topic: "प्रतिशत (Percentage)",
+    question_hi: "दो उम्मीदवारों के बीच हुए एक चुनाव में 10% मतदाताओं ने मत नहीं डाला और डाले गए मतों में से 10% मत अवैध घोषित हो गए। जीतने वाले उम्मीदवार को वैध मतों का 55% प्राप्त हुआ और वह 1,620 मतों से जीत गया। मतदाता सूची में कुल कितने मतदाता थे?",
+    question_en: "In an election between two candidates, 10% of voters did not cast their votes and 10% of the votes polled were declared invalid. The winning candidate got 55% of the valid votes and won by a majority of 1,620 votes. Find the total number of voters in the voting list.",
+    options_hi: ["(a) 20,000", "(b) 18,000", "(c) 25,000", "(d) 16,200"],
+    options_en: ["(a) 20,000", "(b) 18,000", "(c) 25,000", "(d) 16,200"],
+    answer: "(a)",
+    formula_hi: "कुल मत (x) × डाले गए% × वैध% × जीत का अंतर% = जीत के मत",
+    formula_en: "Total Voters (x) × Polled% × Valid% × Margin% = Winning Margin",
+    solution_hi: "<b>1. चरणबद्ध समीकरण:</b><br>• माना कुल मतदाता = x<br>• डाले गए मत = x × (90/100) = (9/10)x<br>• वैध मत = (9/10)x × (9/10) = (81/100)x<br><br><b>2. जीत का अंतर:</b><br>• विजेता को 55% तथा हारने वाले को 45% वैध मत मिले। अंतर = 55% − 45% = 10%।<br>• (81/100)x × (10/100) = 1620 ⇒ 81x / 1000 = 1620<br>• x = (1620 × 1000) / 81 = 20 × 1000 = <b>20,000</b>",
+    solution_en: "<b>1. Single-Line Chain Equation:</b><br>• x × (9/10) × (9/10) × (10/100) = 1620<br><br><b>2. Solving for x:</b><br>• 81x / 1000 = 1620 ⇒ x = 20 × 1000 = <b>20,000</b>",
+    trick_hi: "एक लाइन में हल करें: x × (9/10) × (9/10) × (1/10) = 1620 ➔ 81 से 1620 कटेगा 20 बार ➔ x = 20,000!",
+    trick_en: "Chain trick: x × 0.9 × 0.9 × 0.1 = 1620 ➔ 0.081x = 1620 ➔ x = 20,000!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="20" y="18" width="310" height="78" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
+      <text x="175" y="44" font-size="11.5" font-weight="800" fill="#065f46" text-anchor="middle">x ➔ (90% डाले) ➔ (90% वैध) ➔ (10% अंतर)</text>
+      <text x="175" y="66" font-size="12" font-weight="800" fill="#047857" text-anchor="middle">(81 / 1000) × x = 1,620</text>
+      <text x="175" y="87" font-size="14" font-weight="900" fill="#059669" text-anchor="middle">कुल मतदाता (x) = 20,000</text>
     </svg>`
   },
 
-  // Q20 Target Key: A (नम त्वचा से / Moist Skin)
+  // =======================================================================
+  // ➗ 6. बोडमास एवं सरलीकरण (BODMAS & Simplification) [Q20 - Q22]
+  // =======================================================================
+
+  // Q20 Target Key: D (44)
   {
     id: 20,
-    topic: "पशु जगत एवं जीव विज्ञान",
-    question_hi: "केंचुआ किसकी सहायता से साँस लेता है?",
-    question_en: "With the help of what does an earthworm breathe?",
-    options_hi: ["(a) नम त्वचा से", "(b) गलफड़ों से", "(c) फेफड़ों से", "(d) श्वास नली से"],
-    options_en: ["(a) Moist Skin", "(b) Gills", "(c) Lungs", "(d) Trachea"],
-    answer: "(a)",
-    formula_hi: "केंचुए में श्वसन (Cutaneous Respiration) = नम त्वचा से",
-    formula_en: "Earthworm respiration = Through Moist Skin",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• केंचुए (Earthworm) में फेफड़े या गलफड़े नहीं होते; वह अपनी पतली और <b>नम त्वचा (Moist Skin)</b> के माध्यम से गैसों का आदान-प्रदान करके साँस लेता है।",
-    solution_en: "<b>1. Key Fact:</b><br>• An earthworm breathes directly through its thin, slimy, and <b>moist skin</b>.",
-    trick_hi: "किसान का मित्र 'केंचुआ' अपनी गीली/नम त्वचा से साँस लेता है।",
-    trick_en: "Earthworm breathes through its moist skin.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#fdf4ff" stroke="#c026d3" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#86198f" text-anchor="middle">केंचुए (Earthworm) में श्वसन अंग</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#a21caf" text-anchor="middle">🪱 नम त्वचा से (Moist Skin)</text>
+    topic: "बोडमास एवं सरलीकरण (BODMAS)",
+    question_hi: "सरल कीजिए: 48 − [18 − {16 − (5 − 4 + 1)}]",
+    question_en: "Simplify: 48 − [18 − {16 − (5 − 4 + 1)}]",
+    options_hi: ["(a) 36", "(b) 42", "(c) 46", "(d) 44"],
+    options_en: ["(a) 36", "(b) 42", "(c) 46", "(d) 44"],
+    answer: "(d)",
+    formula_hi: "BODMAS कोष्ठक क्रम: छोटा ( ) ➔ मझला { } ➔ बड़ा [ ]  |  जोड़-घटाव बाएँ से दाएँ",
+    formula_en: "BODMAS Bracket Order: Round ( ) ➔ Curly { } ➔ Square [ ]  |  Add/Sub Left to Right",
+    solution_hi: "<b>1. चरणबद्ध हल (अंदर से बाहर की ओर):</b><br>• छोटा कोष्ठक: (5 − 4 + 1) = (1 + 1) = 2<br>• मझला कोष्ठक: {16 − 2} = 14<br>• बड़ा कोष्ठक: [18 − 14] = 4<br><br><b>2. अंतिम मान:</b><br>• 48 − 4 = <b>44</b>",
+    solution_en: "<b>1. Step-by-Step (Inside Out):</b><br>• Round Bracket: (5 − 4 + 1) = 1 + 1 = 2<br>• Curly Bracket: {16 − 2} = 14<br>• Square Bracket: [18 − 14] = 4<br>• Final Result: 48 − 4 = <b>44</b>",
+    trick_hi: "जाल से बचें! (5 − 4 + 1) में 4 + 1 = 5 न करें; धनात्मक संख्याएँ जोड़ें: (5 + 1) − 4 = 2, फिर 48 − 4 = 44!",
+    trick_en: "Avoid the trap! In (5 − 4 + 1), do (5 + 1) − 4 = 2 (NOT 5 − 5 = 0) ➔ 48 − 4 = 44!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="20" y="18" width="310" height="78" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.8"/>
+      <text x="175" y="44" font-size="11.5" font-weight="800" fill="#1e40af" text-anchor="middle">(5−4+1)=2 ➔ {16−2}=14 ➔ [18−14]=4</text>
+      <text x="175" y="66" font-size="12" font-weight="800" fill="#1d4ed8" text-anchor="middle">48 − 4</text>
+      <text x="175" y="87" font-size="14" font-weight="900" fill="#2563eb" text-anchor="middle">सही उत्तर = 44</text>
     </svg>`
   },
 
-  // =======================================================================
-  // ⚙️ 5. भौतिक विज्ञान एवं बल (Physics & Force) [Q21 - Q25]
-  // =======================================================================
-
-  // Q21 Target Key: B (न्यूटन / Newton)
+  // Q21 Target Key: B (9)
   {
     id: 21,
-    topic: "भौतिक विज्ञान एवं बल",
-    question_hi: "बल की SI इकाई क्या है?",
-    question_en: "What is the SI unit of Force?",
-    options_hi: ["(a) जूल", "(b) न्यूटन", "(c) वाट", "(d) पास्कल"],
-    options_en: ["(a) Joule", "(b) Newton", "(c) Watt", "(d) Pascal"],
+    topic: "बोडमास एवं सरलीकरण (BODMAS)",
+    question_hi: "सरल कीजिए: 72 ÷ 9 का 4 + 16 ÷ 4 × 3 − 5",
+    question_en: "Simplify: 72 ÷ 9 of 4 + 16 ÷ 4 × 3 − 5",
+    options_hi: ["(a) 39", "(b) 9", "(c) 11", "(d) 19"],
+    options_en: ["(a) 39", "(b) 9", "(c) 11", "(d) 19"],
     answer: "(b)",
-    formula_hi: "बल $(F) = \\text{द्रव्यमान }(m) \\times \\text{त्वरण }(a) \\quad | \\quad \\text{SI इकाई} = \\text{न्यूटन (N)}$",
-    formula_en: "Force $(F) = m \\times a \\quad | \\quad \\text{SI Unit} = \\text{Newton (N)}$",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• बल (Force) का अंतर्राष्ट्रीय मानक (SI) मात्रक <b>न्यूटन (Newton - N)</b> है।<br>• $1\\text{ न्यूटन} = 1\\text{ किग्रा} \\cdot \\text{मी/से}^2$ होता है।",
-    solution_en: "<b>1. Key Fact:</b><br>• The SI unit of Force is <b>Newton (N)</b>, named after Sir Isaac Newton.<br>• $1\\text{ N} = 1\\text{ kg}\\cdot\\text{m/s}^2$.",
-    trick_hi: "बल = न्यूटन | कार्य व ऊर्जा = जूल | शक्ति = वाट | दाब = पास्कल।",
-    trick_en: "Force = Newton | Work & Energy = Joule | Power = Watt.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#1e40af" text-anchor="middle">बल सूत्र: F = m × a</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#2563eb" text-anchor="middle">बल की SI इकाई = न्यूटन (Newton)</text>
+    formula_hi: "BODMAS नियम: 'का' (Of) को सदैव भाग (÷) से पहले हल किया जाता है",
+    formula_en: "BODMAS Rule: 'Of' is always evaluated strictly before Division (÷)",
+    solution_hi: "<b>1. 'का' (Of) हल करना:</b><br>• 9 का 4 = 9 × 4 = 36<br>• व्यंजक: 72 ÷ 36 + 16 ÷ 4 × 3 − 5<br><br><b>2. भाग (÷) और गुणा (×):</b><br>• 2 + 4 × 3 − 5<br>• = 2 + 12 − 5 = 14 − 5 = <b>9</b>",
+    solution_en: "<b>1. Evaluate 'Of' First:</b><br>• 9 of 4 = 36 ⇒ 72 ÷ 36 + 16 ÷ 4 × 3 − 5<br><br><b>2. Division, Multiplication, Addition & Subtraction:</b><br>• 2 + 4 × 3 − 5 = 2 + 12 − 5 = <b>9</b>",
+    trick_hi: "जाल से बचें! 72 ÷ 9 पहले न करें — 'का' (of) को चिपकाकर (9 × 4 = 36) पहले हल करें!",
+    trick_en: "Avoid the trap! Bind '9 of 4 = 36' before dividing 72!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="20" y="18" width="310" height="78" rx="10" fill="#fef2f2" stroke="#ef4444" stroke-width="1.8"/>
+      <text x="175" y="44" font-size="11.5" font-weight="800" fill="#991b1b" text-anchor="middle">Step 1 (Of): 9 का 4 = 36  ➔  72 ÷ 36 = 2</text>
+      <text x="175" y="66" font-size="12" font-weight="800" fill="#b91c1c" text-anchor="middle">Step 2: 2 + (16 ÷ 4) × 3 − 5 = 2 + 12 − 5</text>
+      <text x="175" y="87" font-size="14" font-weight="900" fill="#dc2626" text-anchor="middle">सही उत्तर = 9</text>
     </svg>`
   },
 
-  // Q22 Target Key: C (जूल / Joule)
+  // Q22 Target Key: C (2)
   {
     id: 22,
-    topic: "भौतिक विज्ञान एवं बल",
-    question_hi: "कार्य की SI इकाई क्या है?",
-    question_en: "What is the SI unit of Work?",
-    options_hi: ["(a) न्यूटन", "(b) वाट", "(c) जूल", "(d) एम्पियर"],
-    options_en: ["(a) Newton", "(b) Watt", "(c) Joule", "(d) Ampere"],
+    topic: "बोडमास एवं सरलीकरण (BODMAS)",
+    question_hi: "सरल कीजिए: (3/4 ÷ 9/8) + 2/3 का 9/4 − 1/6",
+    question_en: "Simplify: (3/4 ÷ 9/8) + 2/3 of 9/4 − 1/6",
+    options_hi: ["(a) 1", "(b) 5/3", "(c) 2", "(d) 7/6"],
+    options_en: ["(a) 1", "(b) 5/3", "(c) 2", "(d) 7/6"],
     answer: "(c)",
-    formula_hi: "कार्य $(W) = \\text{बल }(F) \\times \\text{विस्थापन }(d) \\quad | \\quad \\text{SI इकाई} = \\text{जूल (J)}$",
-    formula_en: "Work $(W) = F \\times d \\quad | \\quad \\text{SI Unit} = \\text{Joule (J)}$",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• कार्य (Work) और ऊर्जा (Energy) दोनों की SI इकाई <b>जूल (Joule - J)</b> होती है।<br>• जब $1\\text{ न्यूटन}$ बल किसी वस्तु को $1\\text{ मीटर}$ विस्थापित करता है, तो किया गया कार्य $1\\text{ जूल}$ कहलाता है।",
-    solution_en: "<b>1. Key Fact:</b><br>• The SI unit of both Work and Energy is <b>Joule (J)</b>.<br>• $1\\text{ Joule} = 1\\text{ Newton} \\times 1\\text{ meter}$.",
-    trick_hi: "कार्य (Work) और ऊर्जा (Energy) दोनों की इकाई एक ही है — 'जूल (Joule)'!",
-    trick_en: "Both Work and Energy are measured in Joules (J).",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#065f46" text-anchor="middle">कार्य (Work) = बल × विस्थापन</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#059669" text-anchor="middle">कार्य व ऊर्जा की SI इकाई = जूल (Joule)</text>
+    formula_hi: "भिन्न भाग नियम: (a/b) ÷ (c/d) = (a/b) × (d/c)  |  क्रम: कोष्ठक ➔ का ➔ जोड़/घटाव",
+    formula_en: "Fraction Division: (a/b) ÷ (c/d) = (a/b) × (d/c)  |  Order: Bracket ➔ Of ➔ Add/Sub",
+    solution_hi: "<b>1. कोष्ठक एवं 'का' (Of) हल करना:</b><br>• (3/4 ÷ 9/8) = (3/4) × (8/9) = 2/3<br>• 2/3 का 9/4 = (2/3) × (9/4) = 3/2<br><br><b>2. जोड़ और घटाव (ल.स. = 6):</b><br>• 2/3 + 3/2 − 1/6 = (4 + 9 − 1) / 6 = 12 / 6 = <b>2</b>",
+    solution_en: "<b>1. Bracket & Of:</b><br>• (3/4) × (8/9) = 2/3 and (2/3) × (9/4) = 3/2<br><br><b>2. Combine (LCM = 6):</b><br>• 2/3 + 3/2 − 1/6 = (4 + 9 − 1) / 6 = 12 / 6 = <b>2</b>",
+    trick_hi: "तीनों भिन्नों का हर 6 बनाएं: 4/6 + 9/6 − 1/6 = 12/6 = 2!",
+    trick_en: "Convert all fractions to denominator 6: (4 + 9 − 1) / 6 = 12 / 6 = 2!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="20" y="18" width="310" height="78" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
+      <text x="175" y="44" font-size="12" font-weight="800" fill="#065f46" text-anchor="middle">कोष्ठक = 2/3  |  'का' (Of) = 3/2</text>
+      <text x="175" y="66" font-size="12" font-weight="800" fill="#047857" text-anchor="middle">2/3 + 3/2 − 1/6 = (4 + 9 − 1) / 6 = 12 / 6</text>
+      <text x="175" y="87" font-size="14" font-weight="900" fill="#059669" text-anchor="middle">सही उत्तर = 2</text>
     </svg>`
   },
 
-  // Q23 Target Key: A (वाट / Watt)
+  // =======================================================================
+  // 🧮 7. बीजगणित — सूत्र आधारित (Formula-Based Algebra) [Q23 - Q25]
+  // =======================================================================
+
+  // Q23 Target Key: A (110)
   {
     id: 23,
-    topic: "भौतिक विज्ञान एवं बल",
-    question_hi: "शक्ति की SI इकाई क्या है?",
-    question_en: "What is the SI unit of Power?",
-    options_hi: ["(a) वाट", "(b) जूल", "(c) न्यूटन", "(d) वोल्ट"],
-    options_en: ["(a) Watt", "(b) Joule", "(c) Newton", "(d) Volt"],
+    topic: "बीजगणित — सूत्र आधारित (Algebra)",
+    question_hi: "यदि x + 1/x = 5 हो, तो x³ + 1/x³ का मान क्या होगा?",
+    question_en: "If x + 1/x = 5, then what is the value of x³ + 1/x³?",
+    options_hi: ["(a) 110", "(b) 125", "(c) 140", "(d) 115"],
+    options_en: ["(a) 110", "(b) 125", "(c) 140", "(d) 115"],
     answer: "(a)",
-    formula_hi: "शक्ति $(P) = \\frac{\\text{कार्य }(W)}{\\text{समय }(t)} \\quad | \\quad \\text{SI इकाई} = \\text{वाट (W)}$",
-    formula_en: "Power $(P) = \\frac{\\text{Work }(W)}{\\text{Time }(t)} \\quad | \\quad \\text{SI Unit} = \\text{Watt (W)}$",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• कार्य करने की दर को शक्ति (Power) कहते हैं और इसकी SI इकाई <b>वाट (Watt - W)</b> है।<br>• $1\\text{ वाट} = 1\\text{ जूल प्रति सेकंड (J/s)}$ होता है।",
-    solution_en: "<b>1. Key Fact:</b><br>• The rate of doing work is called Power, and its SI unit is <b>Watt (W)</b>.<br>• $1\\text{ Watt} = 1\\text{ Joule/second}$.",
-    trick_hi: "बल्ब और मोटर की शक्ति 'वाट (Watt)' में मापी जाती है!",
-    trick_en: "Power is measured in Watts (1 W = 1 J/s).",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#92400e" text-anchor="middle">शक्ति (Power) = कार्य / समय (J/s)</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#b45309" text-anchor="middle">💡 शक्ति की SI इकाई = वाट (Watt)</text>
+    formula_hi: "यदि x + 1/x = k, तो x³ + 1/x³ = k³ − 3k",
+    formula_en: "If x + 1/x = k, then x³ + 1/x³ = k³ − 3k",
+    solution_hi: "<b>1. दोनों पक्षों का घन (Cube) करने पर:</b><br>• (x + 1/x)³ = x³ + 1/x³ + 3(x + 1/x)<br><br><b>2. मान रखने पर (k = 5):</b><br>• 5³ = x³ + 1/x³ + 3(5)<br>• x³ + 1/x³ = 125 − 15 = <b>110</b>",
+    solution_en: "<b>1. Using Cubic Identity:</b><br>• x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x)<br><br><b>2. Substitute k = 5:</b><br>• 5³ − 3(5) = 125 − 15 = <b>110</b>",
+    trick_hi: "प्लस से प्लस का क्यूब पूछे तो सीधे लगाएं: k³ − 3k = 5³ − 3×5 = 125 − 15 = 110!",
+    trick_en: "Shortcut for + to + cube: k³ − 3k = 125 − 15 = 110!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="20" y="18" width="310" height="78" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.8"/>
+      <text x="175" y="44" font-size="12" font-weight="800" fill="#3730a3" text-anchor="middle">यदि x + 1/x = k  ➔  x³ + 1/x³ = k³ − 3k</text>
+      <text x="175" y="66" font-size="12" font-weight="800" fill="#4338ca" text-anchor="middle">k = 5  ➔  5³ − 3(5) = 125 − 15</text>
+      <text x="175" y="87" font-size="14" font-weight="900" fill="#4f46e5" text-anchor="middle">सही उत्तर = 110</text>
     </svg>`
   },
 
-  // Q24 Target Key: D (जड़त्व / Inertia)
+  // Q24 Target Key: D (316)
   {
     id: 24,
-    topic: "भौतिक विज्ञान एवं बल",
-    question_hi: "गति में परिवर्तन का विरोध करने वाले गुण को क्या कहते हैं?",
-    question_en: "What is the property of an object to resist any change in its state of motion or rest called?",
-    options_hi: ["(a) संवेग", "(b) त्वरण", "(c) आवेग", "(d) जड़त्व"],
-    options_en: ["(a) Momentum", "(b) Acceleration", "(c) Impulse", "(d) Inertia"],
+    topic: "बीजगणित — सूत्र आधारित (Algebra)",
+    question_hi: "यदि a − b = 4 और ab = 21 हो, तो a³ − b³ का मान कितना होगा?",
+    question_en: "If a − b = 4 and ab = 21, what is the value of a³ − b³?",
+    options_hi: ["(a) 280", "(b) 343", "(c) 296", "(d) 316"],
+    options_en: ["(a) 280", "(b) 343", "(c) 296", "(d) 316"],
     answer: "(d)",
-    formula_hi: "न्यूटन का प्रथम गति नियम = जड़त्व का नियम (Law of Inertia)",
-    formula_en: "Newton's First Law of Motion = Law of Inertia",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• किसी वस्तु का वह गुण जिसके कारण वह अपनी विराम अवस्था या एकसमान गति की अवस्था में होने वाले किसी भी परिवर्तन का विरोध करती है, <b>जड़त्व (Inertia)</b> कहलाता है।<br>• किसी वस्तु का द्रव्यमान (Mass) जितना अधिक होता है, उसका जड़त्व भी उतना ही अधिक होता है।",
-    solution_en: "<b>1. Key Fact:</b><br>• <b>Inertia</b> is the natural tendency of an object to resist any change in its state of rest or uniform motion.",
-    trick_hi: "बस के अचानक चलने पर पीछे झुकना 'जड़त्व (Inertia)' का ही उदाहरण है!",
-    trick_en: "Resistance to change in motion = Inertia.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#3730a3" text-anchor="middle">अवस्था परिवर्तन का विरोध करने वाला गुण</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#4f46e5" text-anchor="middle">जड़त्व (Inertia) — न्यूटन का प्रथम नियम</text>
+    formula_hi: "बीजगणितीय सर्वसमिका: a³ − b³ = (a − b)³ + 3ab(a − b)",
+    formula_en: "Algebraic Identity: a³ − b³ = (a − b)³ + 3ab(a − b)",
+    solution_hi: "<b>1. सूत्र का प्रयोग:</b><br>• a³ − b³ = (a − b)³ + 3ab(a − b)<br><br><b>2. दिए गए मान रखने पर:</b><br>• = (4)³ + 3(21)(4)<br>• = 64 + 252 = <b>316</b>",
+    solution_en: "<b>1. Apply Identity:</b><br>• a³ − b³ = (a − b)³ + 3ab(a − b)<br><br><b>2. Substitution:</b><br>• 4³ + 3(21)(4) = 64 + 252 = <b>316</b>",
+    trick_hi: "वैल्यू पुटिंग ट्रिक: 21 के ऐसे गुणनखंड जिनका अंतर 4 हो ➔ a = 7, b = 3; अतः 7³ − 3³ = 343 − 27 = 316!",
+    trick_en: "Value Putting: 7 × 3 = 21 & 7 − 3 = 4 ➔ 7³ − 3³ = 343 − 27 = 316!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="20" y="18" width="310" height="78" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+      <text x="175" y="44" font-size="12" font-weight="800" fill="#92400e" text-anchor="middle">a³ − b³ = (a − b)³ + 3ab(a − b)</text>
+      <text x="175" y="66" font-size="12" font-weight="800" fill="#b45309" text-anchor="middle">64 + 3 × 21 × 4 = 64 + 252 (या 7³ − 3³)</text>
+      <text x="175" y="87" font-size="14" font-weight="900" fill="#d97706" text-anchor="middle">सही उत्तर = 316</text>
     </svg>`
   },
 
-  // Q25 Target Key: C (निर्वात में / Vacuum)
+  // Q25 Target Key: B (3)
   {
     id: 25,
-    topic: "भौतिक विज्ञान एवं बल",
-    question_hi: "ध्वनि किस माध्यम में संचरित नहीं हो सकती?",
-    question_en: "In which of the following media can sound NOT travel?",
-    options_hi: ["(a) ठोस में", "(b) द्रव में", "(c) निर्वात में", "(d) गैस में"],
-    options_en: ["(a) Solid", "(b) Liquid", "(c) Vacuum", "(d) Gas"],
-    answer: "(c)",
-    formula_hi: "ध्वनि एक यांत्रिक तरंग है — यह निर्वात (Vacuum) में गमन नहीं कर सकती",
-    formula_en: "Sound is a mechanical wave — It cannot travel through Vacuum",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• ध्वनि को एक स्थान से दूसरे स्थान तक जाने के लिए किसी माध्यम (ठोस, द्रव या गैस) के कणों की आवश्यकता होती है।<br>• <b>निर्वात (Vacuum)</b> में कोई कण या हवा नहीं होती, इसलिए <b>निर्वात में ध्वनि संचरित नहीं हो सकती</b>।",
-    solution_en: "<b>1. Key Fact:</b><br>• Sound requires a material medium (solid, liquid, or gas) for propagation. Since <b>Vacuum</b> has no particles, sound cannot travel through a vacuum.",
-    trick_hi: "प्रकाश निर्वात में चल सकता है, लेकिन 'ध्वनि (Sound)' बिना हवा/माध्यम (निर्वात) के नहीं चल सकती!",
-    trick_en: "No medium = No sound! Sound cannot travel in Vacuum.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#fef2f2" stroke="#ef4444" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#991b1b" text-anchor="middle">ध्वनि को संचरण हेतु माध्यम आवश्यक है</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#dc2626" text-anchor="middle">🔇 निर्वात में (In Vacuum) ध्वनि नहीं चलती</text>
+    topic: "बीजगणित — सूत्र आधारित (Algebra)",
+    question_hi: "यदि x + y + z = 0 हो, तो (x² / yz) + (y² / zx) + (z² / xy) का मान क्या होगा?",
+    question_en: "If x + y + z = 0, then what is the value of (x² / yz) + (y² / zx) + (z² / xy)?",
+    options_hi: ["(a) 0", "(b) 3", "(c) 1", "(d) −3"],
+    options_en: ["(a) 0", "(b) 3", "(c) 1", "(d) −3"],
+    answer: "(b)",
+    formula_hi: "यदि x + y + z = 0, तो x³ + y³ + z³ = 3xyz",
+    formula_en: "Conditional Identity: If x + y + z = 0, then x³ + y³ + z³ = 3xyz",
+    solution_hi: "<b>1. लघुत्तम समापवर्त्य (LCM = xyz) लेने पर:</b><br>• (x² / yz) + (y² / zx) + (z² / xy) = (x³ + y³ + z³) / xyz<br><br><b>2. सर्वसमिका का प्रयोग:</b><br>• चूँकि x + y + z = 0, अतः x³ + y³ + z³ = 3xyz<br>• मान रखने पर: 3xyz / xyz = <b>3</b>",
+    solution_en: "<b>1. Take LCM (xyz):</b><br>• Expression = (x³ + y³ + z³) / xyz<br><br><b>2. Apply Conditional Identity:</b><br>• Since x + y + z = 0 ⇒ x³ + y³ + z³ = 3xyz<br>• Result = 3xyz / xyz = <b>3</b>",
+    trick_hi: "वैल्यू पुटिंग से जाँचें: x = 1, y = 1, z = −2 रखें ➔ (−1/2) + (−1/2) + 4 = −1 + 4 = 3!",
+    trick_en: "Put x = 1, y = 1, z = −2 ➔ −0.5 − 0.5 + 4 = 3!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="20" y="18" width="310" height="78" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
+      <text x="175" y="44" font-size="12" font-weight="800" fill="#065f46" text-anchor="middle">यदि x + y + z = 0  ➔  x³ + y³ + z³ = 3xyz</text>
+      <text x="175" y="66" font-size="12" font-weight="800" fill="#047857" text-anchor="middle">(x³ + y³ + z³) / xyz = 3xyz / xyz</text>
+      <text x="175" y="87" font-size="14" font-weight="900" fill="#059669" text-anchor="middle">सही उत्तर = 3</text>
     </svg>`
   },
 
   // =======================================================================
-  // ☀️ 6. प्रकाश, ध्वनि एवं ऊष्मा (Light, Sound & Heat) [Q26 - Q30]
+  // 🧠 8. तर्कशक्ति (Reasoning - 5 Questions) [Q26 - Q30]
   // =======================================================================
 
-  // Q26 Target Key: B (आभासी, सीधा और समान आकार का)
+  // Q26 Target Key: C (222)
   {
     id: 26,
-    topic: "प्रकाश, ध्वनि एवं ऊष्मा",
-    question_hi: "समतल दर्पण में कैसा प्रतिबिंब बनता है?",
-    question_en: "What type of image is formed by a plane mirror?",
-    options_hi: ["(a) वास्तविक और उल्टा", "(b) आभासी, सीधा और समान आकार का", "(c) आभासी और बहुत छोटा", "(d) वास्तविक और बड़ा"],
-    options_en: ["(a) Real and Inverted", "(b) Virtual, Erect and of Same Size", "(c) Virtual and Diminished", "(d) Real and Magnified"],
-    answer: "(b)",
-    formula_hi: "समतल दर्पण का प्रतिबिंब = आभासी (Virtual), सीधा (Erect) एवं वस्तु के बराबर आकार का",
-    formula_en: "Plane Mirror Image = Virtual, Erect, and of Same Size as Object",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• घरों में चेहरा देखने के लिए प्रयुक्त <b>समतल दर्पण (Plane Mirror)</b> में सदैव <b>आभासी, सीधा और वस्तु के समान आकार का</b> प्रतिबिंब बनता है।<br>• इसमें पार्श्व परिवर्तन (Lateral Inversion - बायाँ भाग दायाँ दिखना) भी होता है।",
-    solution_en: "<b>1. Key Fact:</b><br>• A <b>plane mirror</b> always forms an image that is <b>virtual, erect, and of the exact same size</b> as the object.",
-    trick_hi: "घर के आईने (समतल दर्पण) में हम हमेशा सीधे और बराबर आकार के दिखते हैं!",
-    trick_en: "Plane mirror = Virtual + Erect + Same Size.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#0369a1" text-anchor="middle">समतल दर्पण (Plane Mirror) की विशेषता</text>
-      <text x="175" y="70" font-size="13.5" font-weight="900" fill="#0284c7" text-anchor="middle">🪞 आभासी, सीधा और समान आकार का प्रतिबिंब</text>
+    topic: "तर्कशक्ति (Reasoning)",
+    question_hi: "दी गई संख्या श्रृंखला में प्रश्नवाचक चिह्न (?) के स्थान पर कौन-सी संख्या आएगी? — 2, 10, 30, 68, 130, ?",
+    question_en: "Which number will replace the question mark (?) in the following number series? — 2, 10, 30, 68, 130, ?",
+    options_hi: ["(a) 216", "(b) 210", "(c) 222", "(d) 232"],
+    options_en: ["(a) 216", "(b) 210", "(c) 222", "(d) 232"],
+    answer: "(c)",
+    formula_hi: "श्रृंखला का नियम: n³ + n  [जहाँ n = 1, 2, 3, 4, 5, 6]",
+    formula_en: "Series Pattern: n³ + n  [where n = 1, 2, 3, 4, 5, 6]",
+    solution_hi: "<b>1. पैटर्न की पहचान:</b><br>• 1³ + 1 = 1 + 1 = 2<br>• 2³ + 2 = 8 + 2 = 10<br>• 3³ + 3 = 27 + 3 = 30<br>• 4³ + 4 = 64 + 4 = 68<br>• 5³ + 5 = 125 + 5 = 130<br><br><b>2. अगला पद:</b><br>• 6³ + 6 = 216 + 6 = <b>222</b>",
+    solution_en: "<b>1. Pattern Analysis:</b><br>• 1³+1=2, 2³+2=10, 3³+3=30, 4³+4=68, 5³+5=130<br><br><b>2. Next Term:</b><br>• 6³ + 6 = 216 + 6 = <b>222</b>",
+    trick_hi: "तेजी से बढ़ती श्रृंखला में हमेशा घन (Cube) के पास की संख्या देखें: 130 = 5³+5, तो अगला = 6³+6 = 222!",
+    trick_en: "Spot cubes in fast-growing series: 5³+5 = 130 ➔ 6³+6 = 222!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="20" y="18" width="310" height="78" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.8"/>
+      <text x="175" y="44" font-size="11.5" font-weight="800" fill="#1e40af" text-anchor="middle">1³+1=2 | 2³+2=10 | 3³+3=30 | 4³+4=68 | 5³+5=130</text>
+      <text x="175" y="66" font-size="12" font-weight="800" fill="#1d4ed8" text-anchor="middle">अगला पद = 6³ + 6 = 216 + 6</text>
+      <text x="175" y="87" font-size="14" font-weight="900" fill="#2563eb" text-anchor="middle">सही उत्तर = 222</text>
     </svg>`
   },
 
-  // Q27 Target Key: A (डेसीबल / Decibel)
+  // Q27 Target Key: A (OJBSC)
   {
     id: 27,
-    topic: "प्रकाश, ध्वनि एवं ऊष्मा",
-    question_hi: "ध्वनि की तीव्रता किस इकाई में मापी जाती है?",
-    question_en: "In which unit is the intensity (loudness) of sound measured?",
-    options_hi: ["(a) डेसीबल", "(b) हर्ट्ज़", "(c) डाइऑप्टर", "(d) कैंडेला"],
-    options_en: ["(a) Decibel", "(b) Hertz", "(c) Dioptre", "(d) Candela"],
+    topic: "तर्कशक्ति (Reasoning)",
+    question_hi: "किसी निश्चित कूट भाषा (Code Language) में 'SMART' को 'USBNT' लिखा जाता है। उसी कूट भाषा में 'BRAIN' को कैसे लिखा जाएगा?",
+    question_en: "In a certain code language, 'SMART' is written as 'USBNT'. How will 'BRAIN' be written in the same code language?",
+    options_hi: ["(a) OJBSC", "(b) CSBJO", "(c) OJCBS", "(d) PJBSC"],
+    options_en: ["(a) OJBSC", "(b) CSBJO", "(c) OJCBS", "(d) PJBSC"],
     answer: "(a)",
-    formula_hi: "ध्वनि की तीव्रता/प्रबलता की इकाई = डेसीबल (dB)",
-    formula_en: "Unit of Sound Intensity / Loudness = Decibel (dB)",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• ध्वनि की तीव्रता या प्रबलता को <b>डेसीबल (Decibel - dB)</b> में मापा जाता है।<br>• जबकि ध्वनि की आवृत्ति (Frequency) को 'हर्ट्ज़ (Hz)' में मापा जाता है।",
-    solution_en: "<b>1. Key Fact:</b><br>• The loudness or intensity of sound is measured in <b>Decibels (dB)</b>.<br>• Frequency of sound is measured in Hertz (Hz).",
-    trick_hi: "ध्वनि की तीव्रता (शोर) = डेसीबल (dB) | ध्वनि की आवृत्ति = हर्ट्ज़ (Hz)।",
-    trick_en: "Loudness = Decibel (dB) | Frequency = Hertz (Hz).",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#065f46" text-anchor="middle">ध्वनि की तीव्रता (Sound Intensity)</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#059669" text-anchor="middle">🔊 डेसीबल (Decibel - dB)</text>
+    formula_hi: "कूट नियम: पहले शब्द के अक्षरों को उल्टा (Reverse) करें, फिर प्रत्येक अक्षर में +1 जोड़ें",
+    formula_en: "Coding Rule: Reverse the word first, then shift each letter by +1",
+    solution_hi: "<b>1. 'SMART' के नियम की जाँच:</b><br>• उल्टा करने पर: S M A R T ➔ T R A M S<br>• प्रत्येक में +1: T+1=U, R+1=S, A+1=B, M+1=N, S+1=T ⇒ <b>USBNT</b><br><br><b>2. 'BRAIN' पर यही नियम लागू करने पर:</b><br>• उल्टा करने पर: B R A I N ➔ N I A R B<br>• प्रत्येक में +1: N+1=O, I+1=J, A+1=B, R+1=S, B+1=C ⇒ <b>OJBSC</b>",
+    solution_en: "<b>1. Decode 'SMART':</b><br>• Reverse: TRAMS ➔ (+1 to each) ➔ USBNT<br><br><b>2. Encode 'BRAIN':</b><br>• Reverse: NIARB ➔ (+1 to each) ➔ <b>OJBSC</b>",
+    trick_hi: "आखिरी अक्षर को पकड़ें: SMART का अंतिम T(+1)=U पहला बना; तो BRAIN का अंतिम N(+1)=O पहला और B(+1)=C अंतिम होगा ➔ OJBSC!",
+    trick_en: "Check ends: N(+1)=O first and B(+1)=C last ➔ OJBSC!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="20" y="18" width="310" height="78" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.8"/>
+      <text x="175" y="44" font-size="12" font-weight="800" fill="#3730a3" text-anchor="middle">SMART ➔ Reverse: TRAMS ➔ (+1) ➔ USBNT</text>
+      <text x="175" y="66" font-size="12" font-weight="800" fill="#4338ca" text-anchor="middle">BRAIN ➔ Reverse: NIARB ➔ (+1)</text>
+      <text x="175" y="87" font-size="14" font-weight="900" fill="#4f46e5" text-anchor="middle">सही कूट = OJBSC</text>
     </svg>`
   },
 
-  // Q28 Target Key: D (चाँदी / Silver)
+  // Q28 Target Key: D (13 किमी, दक्षिण-पूर्व)
   {
     id: 28,
-    topic: "प्रकाश, ध्वनि एवं ऊष्मा",
-    question_hi: "ऊष्मा का सबसे अच्छा चालक कौन-सी धातु है?",
-    question_en: "Which metal is the best conductor of heat?",
-    options_hi: ["(a) लोहा", "(b) एल्युमिनियम", "(c) सीसा", "(d) चाँदी"],
-    options_en: ["(a) Iron", "(b) Aluminium", "(c) Lead", "(d) Silver"],
+    topic: "तर्कशक्ति (Reasoning)",
+    question_hi: "राहुल उत्तर दिशा की ओर 10 किमी चलता है, फिर दाएँ मुड़कर 12 किमी चलता है। इसके बाद वह पुनः दाएँ मुड़कर 15 किमी चलता है। अब वह अपने प्रारंभिक बिंदु से कितनी न्यूनतम दूरी और किस दिशा में है?",
+    question_en: "Rahul walks 10 km North, then turns right and walks 12 km. Then he again turns right and walks 15 km. How far and in which direction is he now from his starting point?",
+    options_hi: ["(a) 13 किमी, उत्तर-पूर्व", "(b) 17 किमी, दक्षिण-पूर्व", "(c) 15 किमी, दक्षिण-पश्चिम", "(d) 13 किमी, दक्षिण-पूर्व"],
+    options_en: ["(a) 13 km, North-East", "(b) 17 km, South-East", "(c) 15 km, South-West", "(d) 13 km, South-East"],
     answer: "(d)",
-    formula_hi: "ऊष्मा एवं विद्युत का सर्वोत्तम चालक धातु = चाँदी (Silver - Ag)",
-    formula_en: "Best conductor of Heat and Electricity = Silver (Ag)",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• सभी धातुओं में <b>चाँदी (Silver)</b> ऊष्मा और विद्युत दोनों का <b>सबसे अच्छा चालक (Best Conductor)</b> है। चाँदी के बाद दूसरे स्थान पर ताँबा (Copper) आता है।",
-    solution_en: "<b>1. Key Fact:</b><br>• <b>Silver</b> is the best conductor of both heat and electricity among all metals, followed by copper.",
-    trick_hi: "चाँदी (Silver) नंबर 1 चालक है और ताँबा (Copper) नंबर 2 चालक है!",
-    trick_en: "Best Conductor = 1st Silver (Ag), 2nd Copper (Cu).",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#f8fafc" stroke="#64748b" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#334155" text-anchor="middle">ऊष्मा एवं विद्युत का सर्वोत्तम चालक धातु</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#0f172a" text-anchor="middle">🥈 चाँदी (Silver - Ag)</text>
+    formula_hi: "न्यूनतम दूरी (पाइथागोरस प्रमेय) = √[(पूर्व-पश्चिम अंतर)² + (उत्तर-दक्षिण अंतर)²]",
+    formula_en: "Shortest Distance = √[(East-West Diff)² + (North-South Diff)²]",
+    solution_hi: "<b>1. दिशावार विस्थापन:</b><br>• उत्तर = 10 किमी, फिर दाएँ (पूर्व) = 12 किमी, फिर दाएँ (दक्षिण) = 15 किमी।<br>• शुद्ध उत्तर-दक्षिण अंतर = 15 दक्षिण − 10 उत्तर = 5 किमी दक्षिण।<br>• शुद्ध पूर्व-पश्चिम = 12 किमी पूर्व।<br><br><b>2. दूरी एवं दिशा:</b><br>• न्यूनतम दूरी = √(12² + 5²) = √(144 + 25) = √169 = <b>13 किमी</b><br>• दिशा = <b>दक्षिण-पूर्व (South-East)</b>",
+    solution_en: "<b>1. Net Displacement:</b><br>• North-South: 15 S − 10 N = 5 km South<br>• East-West: 12 km East<br><br><b>2. Shortest Distance & Direction:</b><br>• √(12² + 5²) = √169 = <b>13 km, South-East</b>",
+    trick_hi: "NESW ट्रिक: N=10, E=12, S=15 ➔ विपरीत (S−N) = 5S और 12E ➔ त्रिक (5, 12, 13) = 13 किमी, दक्षिण-पूर्व!",
+    trick_en: "NESW Trick: 15S − 10N = 5S & 12E ➔ Triplet (5, 12, 13) = 13 km South-East!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <line x1="90" y1="68" x2="90" y2="22" stroke="#2563eb" stroke-width="2.2"/>
+      <line x1="90" y1="22" x2="210" y2="22" stroke="#2563eb" stroke-width="2.2"/>
+      <line x1="210" y1="22" x2="210" y2="95" stroke="#2563eb" stroke-width="2.2"/>
+      <line x1="90" y1="68" x2="210" y2="95" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="4 2"/>
+      <circle cx="90" cy="68" r="4.5" fill="#16a34a"/>
+      <circle cx="210" cy="95" r="4.5" fill="#dc2626"/>
+      <text x="65" y="48" font-size="10.5" font-weight="800" fill="#1e40af" text-anchor="middle">10 N</text>
+      <text x="150" y="16" font-size="10.5" font-weight="800" fill="#1e40af" text-anchor="middle">12 E</text>
+      <text x="232" y="60" font-size="10.5" font-weight="800" fill="#1e40af" text-anchor="middle">15 S</text>
+      <text x="288" y="88" font-size="11.5" font-weight="900" fill="#dc2626" text-anchor="middle">13 किमी (SE)</text>
+      <text x="64" y="82" font-size="10" font-weight="800" fill="#15803d" text-anchor="middle">प्रारंभ</text>
     </svg>`
   },
 
-  // Q29 Target Key: C (विकिरण / Radiation)
+  // Q29 Target Key: B (भांजा / Nephew)
   {
     id: 29,
-    topic: "प्रकाश, ध्वनि एवं ऊष्मा",
-    question_hi: "ऊष्मा का स्थानांतरण निर्वात में किस विधि से होता है?",
-    question_en: "By which method does heat transfer take place in a vacuum?",
-    options_hi: ["(a) चालन", "(b) संवहन", "(c) विकिरण", "(d) वाष्पन"],
-    options_en: ["(a) Conduction", "(b) Convection", "(c) Radiation", "(d) Evaporation"],
-    answer: "(c)",
-    formula_hi: "बिना किसी माध्यम (निर्वात) के ऊष्मा का संचरण = विकिरण (Radiation)",
-    formula_en: "Heat transfer without any medium (in vacuum) = Radiation",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• ऊष्मा के स्थानांतरण की <b>विकिरण (Radiation)</b> विधि में किसी माध्यम की आवश्यकता नहीं होती।<br>• सूर्य की ऊष्मा अंतरिक्ष के निर्वात से होकर पृथ्वी तक <b>विकिरण विधि</b> द्वारा ही पहुँचती है।",
-    solution_en: "<b>1. Key Fact:</b><br>• <b>Radiation</b> is the mode of heat transfer that does not require any medium and can take place through a vacuum (e.g., heat from the Sun reaching Earth).",
-    trick_hi: "ठोस में 'चालन', द्रव/गैस में 'संवहन', और निर्वात (सूर्य की धूप) में 'विकिरण'!",
-    trick_en: "Solid = Conduction | Fluids = Convection | Vacuum = Radiation.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#92400e" text-anchor="middle">निर्वात में ऊष्मा का स्थानांतरण (सूर्य से पृथ्वी तक)</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#d97706" text-anchor="middle">☀️ विकिरण (Radiation)</text>
+    topic: "तर्कशक्ति (Reasoning)",
+    question_hi: "एक तस्वीर की ओर इशारा करते हुए अमित ने कहा, \"वह मेरे दादा के इकलौते पुत्र की इकलौती पुत्री का पुत्र है।\" तस्वीर में दिख रहा लड़का अमित का क्या लगता है?",
+    question_en: "Pointing to a photograph, Amit said, \"He is the son of the only daughter of the only son of my grandfather.\" How is the boy in the photograph related to Amit?",
+    options_hi: ["(a) भाई (Brother)", "(b) भांजा (Nephew)", "(c) चचेरा भाई (Cousin)", "(d) पुत्र (Son)"],
+    options_en: ["(a) Brother", "(b) Nephew", "(c) Cousin", "(d) Son"],
+    answer: "(b)",
+    formula_hi: "रक्त संबंध ट्रिक: वाक्य को हमेशा 'मेरे' (वक्ता) से शुरू करके चरणबद्ध तोड़ें",
+    formula_en: "Blood Relation Rule: Break the sentence step-by-step starting from 'My' (Speaker)",
+    solution_hi: "<b>1. संबंधों का चरणबद्ध विश्लेषण:</b><br>• अमित के दादा का इकलौता पुत्र = <b>अमित के पिता</b><br>• अमित के पिता की इकलौती पुत्री = <b>अमित की बहन</b><br>• अमित की बहन का पुत्र = <b>अमित का भांजा (Nephew)</b><br><br><b>2. निष्कर्ष:</b><br>• तस्वीर वाला लड़का अमित का <b>भांजा (Nephew)</b> है।",
+    solution_en: "<b>1. Step-by-Step Breakdown:</b><br>• Only son of Amit's grandfather = <b>Amit's Father</b><br>• Only daughter of Amit's father = <b>Amit's Sister</b><br>• Son of Amit's sister = <b>Amit's Nephew</b>",
+    trick_hi: "पीछे से या 'मेरे' से जोड़ें: दादा का इकलौता बेटा (पिता) ➔ उनकी इकलौती बेटी (बहन) ➔ उसका बेटा = भांजा!",
+    trick_en: "Grandfather's only son (Father) ➔ his only daughter (Sister) ➔ her son = Nephew!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <rect x="20" y="18" width="310" height="78" rx="10" fill="#fdf4ff" stroke="#c026d3" stroke-width="1.8"/>
+      <text x="175" y="44" font-size="11.5" font-weight="800" fill="#86198f" text-anchor="middle">दादा ➔ इकलौता पुत्र (पिता) ➔ इकलौती पुत्री (बहन)</text>
+      <text x="175" y="66" font-size="12" font-weight="800" fill="#a21caf" text-anchor="middle">बहन का पुत्र = अमित का भांजा</text>
+      <text x="175" y="87" font-size="14" font-weight="900" fill="#c026d3" text-anchor="middle">सही उत्तर = भांजा (Nephew)</text>
     </svg>`
   },
 
-  // Q30 Target Key: B (100°C)
+  // Q30 Target Key: C (40)
   {
     id: 30,
-    topic: "प्रकाश, ध्वनि एवं ऊष्मा",
-    question_hi: "पानी का सामान्य क्वथनांक कितना होता है?",
-    question_en: "What is the normal boiling point of water?",
-    options_hi: ["(a) 0°C", "(b) 100°C", "(c) 37°C", "(d) 4°C"],
-    options_en: ["(a) 0°C", "(b) 100°C", "(c) 37°C", "(d) 4°C"],
-    answer: "(b)",
-    formula_hi: "पानी का हिमांक (Freezing Point) = $0^\\circ\\text{C}$ | क्वथनांक (Boiling Point) = $100^\\circ\\text{C}$",
-    formula_en: "Freezing Point of Water = $0^\\circ\\text{C}$ | Boiling Point of Water = $100^\\circ\\text{C}$",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• सामान्य वायुमंडलीय दाब पर शुद्ध जल जिस तापमान पर उबलकर भाप बनने लगता है, उसे क्वथनांक कहते हैं। पानी का सामान्य क्वथनांक <b>100°C</b> होता है।<br>• पानी का हिमांक (बर्फ जमने का तापमान) <b>0°C</b> होता है।",
-    solution_en: "<b>1. Key Fact:</b><br>• At standard atmospheric pressure, the normal boiling point of pure water is <b>100°C</b> (or 373.15 K).",
-    trick_hi: "0°C पर पानी जमता है (हिमांक) और 100°C पर पानी उबलता है (क्वथनांक)!",
-    trick_en: "0°C = Freezing Point | 100°C = Boiling Point.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#fef2f2" stroke="#ef4444" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#991b1b" text-anchor="middle">हिमांक = 0°C  |  सामान्य क्वथनांक (उबलना)</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#dc2626" text-anchor="middle">🌡️ क्वथनांक = 100°C</text>
-    </svg>`
-  },
-
-  // =======================================================================
-  // 🧪 7. रसायन विज्ञान (Chemistry) [Q31 - Q35]
-  // =======================================================================
-
-  // Q31 Target Key: B (NaCl)
-  {
-    id: 31,
-    topic: "रसायन विज्ञान",
-    question_hi: "साधारण नमक का रासायनिक सूत्र क्या है?",
-    question_en: "What is the chemical formula of common salt?",
-    options_hi: ["(a) H₂O", "(b) NaCl", "(c) CO₂", "(d) NaOH"],
-    options_en: ["(a) H₂O", "(b) NaCl", "(c) CO₂", "(d) NaOH"],
-    answer: "(b)",
-    formula_hi: "साधारण नमक (सोडियम क्लोराइड) = $\\text{NaCl}$",
-    formula_en: "Common Salt (Sodium Chloride) = $\\text{NaCl}$",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• खाने वाले साधारण नमक का रासायनिक नाम <b>सोडियम क्लोराइड (Sodium Chloride)</b> है और इसका रासायनिक सूत्र <b>NaCl</b> है।",
-    solution_en: "<b>1. Key Fact:</b><br>• The chemical name of common table salt is <b>Sodium Chloride</b> and its chemical formula is <b>NaCl</b>.",
-    trick_hi: "सोडियम (Na) + क्लोरीन (Cl) = साधारण नमक (NaCl)!",
-    trick_en: "Sodium (Na) + Chloride (Cl) = NaCl.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#1e40af" text-anchor="middle">साधारण नमक (Sodium Chloride)</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#2563eb" text-anchor="middle">🧂 रासायनिक सूत्र = NaCl</text>
-    </svg>`
-  },
-
-  // Q32 Target Key: C (Au)
-  {
-    id: 32,
-    topic: "रसायन विज्ञान",
-    question_hi: "सोने का रासायनिक प्रतीक क्या है?",
-    question_en: "What is the chemical symbol of Gold?",
-    options_hi: ["(a) Ag", "(b) Fe", "(c) Au", "(d) Cu"],
-    options_en: ["(a) Ag", "(b) Fe", "(c) Au", "(d) Cu"],
+    topic: "तर्कशक्ति (Reasoning)",
+    question_hi: "छात्रों की एक पंक्ति में मोहन बाएँ से 14वें स्थान पर और सोहन दाएँ से 18वें स्थान पर है। यदि वे दोनों आपस में अपना स्थान बदल लें, तो मोहन बाएँ से 23वें स्थान पर आ जाता है। पंक्ति में कुल कितने छात्र हैं?",
+    question_en: "In a row of students, Mohan is 14th from the left and Sohan is 18th from the right. If they interchange their positions, Mohan becomes 23rd from the left. How many total students are there in the row?",
+    options_hi: ["(a) 39", "(b) 41", "(c) 40", "(d) 42"],
+    options_en: ["(a) 39", "(b) 41", "(c) 40", "(d) 42"],
     answer: "(c)",
-    formula_hi: "सोना (Gold - लैटिन नाम: Aurum) = $\\text{Au}$",
-    formula_en: "Gold (Latin: Aurum) = $\\text{Au}$",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• सोने (Gold) का लैटिन नाम 'ऑरम (Aurum)' है, इसलिए इसका रासायनिक प्रतीक <b>Au</b> होता है।<br>• चाँदी (Silver) का प्रतीक <b>Ag</b> और लोहे (Iron) का प्रतीक <b>Fe</b> होता है।",
-    solution_en: "<b>1. Key Fact:</b><br>• The chemical symbol of Gold is <b>Au</b>, derived from its Latin name <i>Aurum</i>.",
-    trick_hi: "सोना = Au (ऑरम) | चाँदी = Ag (अर्जेंटम) | लोहा = Fe (फेरम)।",
-    trick_en: "Gold = Au | Silver = Ag | Iron = Fe.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#92400e" text-anchor="middle">सोना (Gold — लैटिन नाम: Aurum)</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#b45309" text-anchor="middle">🥇 रासायनिक प्रतीक = Au</text>
-    </svg>`
-  },
-
-  // Q33 Target Key: D (Fe)
-  {
-    id: 33,
-    topic: "रसायन विज्ञान",
-    question_hi: "लोहे का रासायनिक प्रतीक क्या है?",
-    question_en: "What is the chemical symbol of Iron?",
-    options_hi: ["(a) Ir", "(b) Au", "(c) Ag", "(d) Fe"],
-    options_en: ["(a) Ir", "(b) Au", "(c) Ag", "(d) Fe"],
-    answer: "(d)",
-    formula_hi: "लोहा (Iron - लैटिन नाम: Ferrum) = $\\text{Fe}$",
-    formula_en: "Iron (Latin: Ferrum) = $\\text{Fe}$",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• लोहे (Iron) का लैटिन नाम 'फेरम (Ferrum)' होता है, जिस कारण इसका रासायनिक प्रतीक <b>Fe</b> है।",
-    solution_en: "<b>1. Key Fact:</b><br>• The chemical symbol for Iron is <b>Fe</b>, taken from its Latin name <i>Ferrum</i>.",
-    trick_hi: "फेरम (Ferrum) के प्रथम दो अक्षर 'Fe' = लोहा (Iron)!",
-    trick_en: "Ferrum -> Fe = Iron.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#334155" text-anchor="middle">लोहा (Iron — लैटिन नाम: Ferrum)</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#0f172a" text-anchor="middle">⚙️ रासायनिक प्रतीक = Fe</text>
-    </svg>`
-  },
-
-  // Q34 Target Key: A (7)
-  {
-    id: 34,
-    topic: "रसायन विज्ञान",
-    question_hi: "शुद्ध जल का pH मान कितना होता है?",
-    question_en: "What is the pH value of pure water?",
-    options_hi: ["(a) 7", "(b) 5", "(c) 9", "(d) 0"],
-    options_en: ["(a) 7", "(b) 5", "(c) 9", "(d) 0"],
-    answer: "(a)",
-    formula_hi: "उदासीन विलयन (शुद्ध जल) का pH मान = $7$",
-    formula_en: "pH of neutral pure water = $7$",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• शुद्ध जल न तो अम्लीय होता है और न ही क्षारीय, यह <b>उदासीन (Neutral)</b> होता है। इसलिए शुद्ध जल का pH मान ठीक <b>7</b> होता है।<br>• 7 से कम pH = अम्लीय (Acidic) | 7 से अधिक pH = क्षारीय (Basic)।",
-    solution_en: "<b>1. Key Fact:</b><br>• Pure water is neutral in nature, so its pH value is exactly <b>7</b>.<br>• pH < 7 is Acidic, and pH > 7 is Basic.",
-    trick_hi: "pH 7 = उदासीन (शुद्ध जल) | 7 से कम = अम्ल | 7 से ज्यादा = क्षार!",
-    trick_en: "pH 7 = Neutral (Pure Water).",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#065f46" text-anchor="middle">अम्ल (&lt;7)  ◀  उदासीन शुद्ध जल (7)  ▶  क्षार (&gt;7)</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#059669" text-anchor="middle">💧 शुद्ध जल का pH मान = 7</text>
-    </svg>`
-  },
-
-  // Q35 Target Key: B (लाल / Red)
-  {
-    id: 35,
-    topic: "रसायन विज्ञान",
-    question_hi: "अम्ल नीले लिटमस पत्र को किस रंग में बदलता है?",
-    question_en: "Into which color does an acid turn blue litmus paper?",
-    options_hi: ["(a) हरा", "(b) लाल", "(c) पीला", "(d) काला"],
-    options_en: ["(a) Green", "(b) Red", "(c) Yellow", "(d) Black"],
-    answer: "(b)",
-    formula_hi: "अम्ल (Acid) : नीला लिटमस $\\to$ लाल (Red) | क्षार (Base) : लाल लिटमस $\\to$ नीला (Blue)",
-    formula_en: "Acid turns Blue litmus $\\to$ Red | Base turns Red litmus $\\to$ Blue",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• <b>अम्ल (Acid)</b> स्वाद में खट्टे होते हैं और ये <b>नीले लिटमस पत्र को लाल (Red)</b> कर देते हैं।<br>• जबकि क्षार (Base) लाल लिटमस पत्र को नीला कर देते हैं।",
-    solution_en: "<b>1. Key Fact:</b><br>• Acids turn <b>blue litmus paper into red</b>, whereas bases turn red litmus paper into blue.",
-    trick_hi: "शब्द याद रखें <b>'अनिल'</b>: <b>अ</b>म्ल + <b>नी</b>ला लिटमस $\\to$ <b>ल</b>ाल!",
-    trick_en: "Hindi trick 'अ-नि-ल': Acid turns Blue (नीला) to Red (लाल)!",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#fef2f2" stroke="#ef4444" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#991b1b" text-anchor="middle">ट्रिक 'अनिल': अम्ल + नीला लिटमस ➔ लाल</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#dc2626" text-anchor="middle">🧪 सही उत्तर = लाल (Red)</text>
-    </svg>`
-  },
-
-  // =======================================================================
-  // 🪐 8. पृथ्वी एवं अंतरिक्ष विज्ञान (Earth & Space Science) [Q36 - Q40]
-  // =======================================================================
-
-  // Q36 Target Key: C (बृहस्पति / Jupiter)
-  {
-    id: 36,
-    topic: "पृथ्वी एवं अंतरिक्ष विज्ञान",
-    question_hi: "सौरमंडल का सबसे बड़ा ग्रह कौन-सा है?",
-    question_en: "Which is the largest planet in our solar system?",
-    options_hi: ["(a) पृथ्वी", "(b) शनि", "(c) बृहस्पति", "(d) मंगल"],
-    options_en: ["(a) Earth", "(b) Saturn", "(c) Jupiter", "(d) Mars"],
-    answer: "(c)",
-    formula_hi: "सौरमंडल का सबसे बड़ा ग्रह = बृहस्पति (Jupiter) | सबसे छोटा ग्रह = बुध (Mercury)",
-    formula_en: "Largest Planet = Jupiter | Smallest Planet = Mercury",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• हमारे सौरमंडल का आकार और द्रव्यमान में सबसे बड़ा ग्रह <b>बृहस्पति (Jupiter)</b> है। यह इतना विशाल है कि इसमें लगभग 1300 पृथ्वियाँ समा सकती हैं।",
-    solution_en: "<b>1. Key Fact:</b><br>• <b>Jupiter</b> is the largest planet in our solar system by both mass and volume.",
-    trick_hi: "'बृहस्पति' का अर्थ ही 'गुरु/सबसे बड़ा' है — सौरमंडल का सबसे बड़ा ग्रह!",
-    trick_en: "Jupiter is the giant king of planets.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#92400e" text-anchor="middle">सौरमंडल का सबसे विशाल ग्रह</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#d97706" text-anchor="middle">🪐 बृहस्पति (Jupiter)</text>
-    </svg>`
-  },
-
-  // Q37 Target Key: A (बुध / Mercury)
-  {
-    id: 37,
-    topic: "पृथ्वी एवं अंतरिक्ष विज्ञान",
-    question_hi: "सूर्य के सबसे निकट ग्रह कौन-सा है?",
-    question_en: "Which planet is closest to the Sun?",
-    options_hi: ["(a) बुध", "(b) शुक्र", "(c) पृथ्वी", "(d) मंगल"],
-    options_en: ["(a) Mercury", "(b) Venus", "(c) Earth", "(d) Mars"],
-    answer: "(a)",
-    formula_hi: "सूर्य से बढ़ती दूरी का क्रम: बुध $\\to$ शुक्र $\\to$ पृथ्वी $\\to$ मंगल",
-    formula_en: "Order from Sun: Mercury $\\to$ Venus $\\to$ Earth $\\to$ Mars",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• सूर्य के सबसे निकट स्थित और सौरमंडल का सबसे छोटा ग्रह <b>बुध (Mercury)</b> है।<br>• यह मात्र 88 दिनों में सूर्य की एक परिक्रमा पूरी कर लेता है।",
-    solution_en: "<b>1. Key Fact:</b><br>• <b>Mercury</b> is the closest planet to the Sun and also the smallest planet in our solar system.",
-    trick_hi: "सूर्य के सबसे पास 'बुध (Mercury)' और सबसे दूर 'वरुण (Neptune)' है!",
-    trick_en: "Closest to Sun = Mercury | Farthest from Sun = Neptune.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#0369a1" text-anchor="middle">सूर्य से ग्रहों का क्रम: ☀️ ➔ बुध ➔ शुक्र ➔ पृथ्वी</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#0284c7" text-anchor="middle">सूर्य के सबसे निकट = बुध (Mercury)</text>
-    </svg>`
-  },
-
-  // Q38 Target Key: D (मंगल / Mars)
-  {
-    id: 38,
-    topic: "पृथ्वी एवं अंतरिक्ष विज्ञान",
-    question_hi: "लाल ग्रह किसे कहा जाता है?",
-    question_en: "Which planet is known as the 'Red Planet'?",
-    options_hi: ["(a) शुक्र", "(b) शनि", "(c) अरुण", "(d) मंगल"],
-    options_en: ["(a) Venus", "(b) Saturn", "(c) Uranus", "(d) Mars"],
-    answer: "(d)",
-    formula_hi: "आयरन ऑक्साइड (लौह ऑक्साइड) की अधिकता के कारण लाल ग्रह = मंगल (Mars)",
-    formula_en: "Red Planet (due to Iron Oxide) = Mars",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• <b>मंगल ग्रह (Mars)</b> की मिट्टी में आयरन ऑक्साइड (Iron Oxide) की अत्यधिक मात्रा पाई जाती है, जिसके कारण यह अंतरिक्ष से लाल रंग का दिखाई देता है। इसलिए इसे <b>'लाल ग्रह'</b> कहा जाता है।",
-    solution_en: "<b>1. Key Fact:</b><br>• <b>Mars</b> is called the Red Planet because its surface is covered with reddish iron oxide (rust).",
-    trick_hi: "नीला ग्रह = पृथ्वी (जल के कारण) | लाल ग्रह = मंगल (आयरन ऑक्साइड के कारण)!",
-    trick_en: "Blue Planet = Earth | Red Planet = Mars.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#fef2f2" stroke="#ef4444" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#991b1b" text-anchor="middle">आयरन ऑक्साइड के कारण लाल दिखने वाला ग्रह</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#dc2626" text-anchor="middle">🔴 लाल ग्रह = मंगल (Mars)</text>
-    </svg>`
-  },
-
-  // Q39 Target Key: B (नाइट्रोजन / Nitrogen)
-  {
-    id: 39,
-    topic: "पृथ्वी एवं अंतरिक्ष विज्ञान",
-    question_hi: "पृथ्वी के वायुमंडल में सबसे अधिक कौन-सी गैस है?",
-    question_en: "Which gas is the most abundant in the Earth's atmosphere?",
-    options_hi: ["(a) ऑक्सीजन", "(b) नाइट्रोजन", "(c) कार्बन डाइऑक्साइड", "(d) आर्गन"],
-    options_en: ["(a) Oxygen", "(b) Nitrogen", "(c) Carbon Dioxide", "(d) Argon"],
-    answer: "(b)",
-    formula_hi: "वायुमंडल संघटन: नाइट्रोजन ($78\\%$) + ऑक्सीजन ($21\\%$) + अन्य गैसें ($1\\%$)",
-    formula_en: "Atmosphere Composition: Nitrogen ($78\\%$) + Oxygen ($21\\%$) + Others ($1\\%$)",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• पृथ्वी के वायुमंडल में सबसे अधिक मात्रा में पाई जाने वाली गैस <b>नाइट्रोजन (Nitrogen - $N_2$)</b> है, जो कुल वायु का लगभग <b>78%</b> भाग है।<br>• दूसरे स्थान पर ऑक्सीजन (लगभग 21%) है।",
-    solution_en: "<b>1. Key Fact:</b><br>• <b>Nitrogen</b> is the most abundant gas in Earth's atmosphere, making up about <b>78%</b> of the air, while Oxygen makes up about 21%.",
-    trick_hi: "हवा में नंबर 1 पर नाइट्रोजन (78%) और नंबर 2 पर ऑक्सीजन (21%) है!",
-    trick_en: "Nitrogen = 78% (1st) | Oxygen = 21% (2nd).",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#065f46" text-anchor="middle">नाइट्रोजन: 78%  |  ऑक्सीजन: 21%  |  अन्य: 1%</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#059669" text-anchor="middle">सर्वाधिक गैस = नाइट्रोजन (Nitrogen)</text>
-    </svg>`
-  },
-
-  // Q40 Target Key: C (नाभिकीय संलयन / Nuclear Fusion)
-  {
-    id: 40,
-    topic: "पृथ्वी एवं अंतरिक्ष विज्ञान",
-    question_hi: "सूर्य में ऊर्जा उत्पन्न होने की मुख्य प्रक्रिया क्या है?",
-    question_en: "What is the main process of energy generation in the Sun?",
-    options_hi: ["(a) नाभिकीय विखंडन", "(b) रासायनिक दहन", "(c) नाभिकीय संलयन", "(d) वाष्पीकरण"],
-    options_en: ["(a) Nuclear Fission", "(b) Chemical Combustion", "(c) Nuclear Fusion", "(d) Evaporation"],
-    answer: "(c)",
-    formula_hi: "सूर्य एवं तारों की अपार ऊर्जा का स्रोत = नाभिकीय संलयन (हाइड्रोजन का हीलियम में संलयन)",
-    formula_en: "Source of Solar Energy = Nuclear Fusion (Hydrogen nuclei fusing into Helium)",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• सूर्य के केंद्र में अत्यधिक ताप और दाब पर हाइड्रोजन के हल्के नाभिक आपस में जुड़कर हीलियम का भारी नाभिक बनाते हैं। इस प्रक्रिया को <b>नाभिकीय संलयन (Nuclear Fusion)</b> कहते हैं, जिससे अपार ऊर्जा और प्रकाश उत्पन्न होता है।",
-    solution_en: "<b>1. Key Fact:</b><br>• Energy in the Sun and stars is produced by <b>Nuclear Fusion</b>, where hydrogen nuclei fuse together to form helium, releasing tremendous energy.",
-    trick_hi: "सूर्य में हाइड्रोजन के कण जुड़ते (संलयित होते) हैं = नाभिकीय संलयन!",
-    trick_en: "Sun fuses Hydrogen into Helium = Nuclear Fusion.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#92400e" text-anchor="middle">हाइड्रोजन + हाइड्रोजन ➔ हीलियम + अपार ऊर्जा</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#d97706" text-anchor="middle">☀️ नाभिकीय संलयन (Nuclear Fusion)</text>
-    </svg>`
-  },
-
-  // =======================================================================
-  // 🌍 9. पर्यावरण एवं प्राकृतिक संसाधन (Environment & Resources) [Q41 - Q45]
-  // =======================================================================
-
-  // Q41 Target Key: B (सूर्य की हानिकारक पराबैंगनी किरणों से)
-  {
-    id: 41,
-    topic: "पर्यावरण एवं प्राकृतिक संसाधन",
-    question_hi: "ओजोन परत हमें किससे बचाती है?",
-    question_en: "From what does the Ozone layer protect us?",
-    options_hi: ["(a) अम्लीय वर्षा से", "(b) सूर्य की हानिकारक पराबैंगनी किरणों से", "(c) भूकंप से", "(d) ध्वनि प्रदूषण से"],
-    options_en: ["(a) Acid Rain", "(b) Harmful Ultraviolet (UV) Rays of the Sun", "(c) Earthquakes", "(d) Noise Pollution"],
-    answer: "(b)",
-    formula_hi: "ओजोन परत ($O_3$) = पृथ्वी का सुरक्षा कवच (UV किरणों का अवशोषण)",
-    formula_en: "Ozone Layer ($O_3$) = Earth's protective shield against UV rays",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• समताप मंडल (Stratosphere) में पाई जाने वाली <b>ओजोन परत ($O_3$)</b> पृथ्वी के लिए सुरक्षा छतरी की तरह कार्य करती है और हमें <b>सूर्य की हानिकारक पराबैंगनी किरणों (Ultraviolet / UV Rays)</b> से बचाती है।",
-    solution_en: "<b>1. Key Fact:</b><br>• The <b>Ozone layer ($O_3$)</b> in the stratosphere absorbs the <b>Sun's harmful Ultraviolet (UV) rays</b>, protecting living beings from skin cancer and eye damage.",
-    trick_hi: "ओजोन परत ($O_3$) पृथ्वी का 'सनस्क्रीन छाता' है जो UV किरणों को रोकता है!",
-    trick_en: "Ozone Layer blocks harmful UV rays from the Sun.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#1e40af" text-anchor="middle">ओजोन परत (O₃) — पृथ्वी का सुरक्षा कवच</text>
-      <text x="175" y="70" font-size="12.5" font-weight="900" fill="#2563eb" text-anchor="middle">🛡️ सूर्य की हानिकारक पराबैंगनी (UV) किरणों से रक्षा</text>
-    </svg>`
-  },
-
-  // Q42 Target Key: C (ग्रीनहाउस गैसों की बढ़ती मात्रा)
-  {
-    id: 42,
-    topic: "पर्यावरण एवं प्राकृतिक संसाधन",
-    question_hi: "ग्लोबल वार्मिंग का मुख्य कारण क्या है?",
-    question_en: "What is the main cause of Global Warming?",
-    options_hi: ["(a) वृक्षारोपण में वृद्धि", "(b) ऑक्सीजन की अधिकता", "(c) ग्रीनहाउस गैसों की बढ़ती मात्रा", "(d) नाइट्रोजन का कम होना"],
-    options_en: ["(a) Increase in afforestation", "(b) Excess of oxygen", "(c) Increasing amount of greenhouse gases", "(d) Decrease in nitrogen"],
-    answer: "(c)",
-    formula_hi: "वैश्विक तापन (Global Warming) का मुख्य कारण = ग्रीनहाउस गैसों ($CO_2$, मीथेन) में वृद्धि",
-    formula_en: "Main Cause of Global Warming = Rising Greenhouse Gases ($CO_2$, $CH_4$)",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• वायुमंडल में कार्बन डाइऑक्साइड ($CO_2$), मीथेन ($CH_4$) आदि <b>ग्रीनहाउस गैसों की बढ़ती मात्रा</b> पृथ्वी की ऊष्मा को बाहर जाने से रोकती है, जिससे पृथ्वी का औसत तापमान बढ़ रहा है। इसे ही <b>ग्लोबल वार्मिंग</b> कहते हैं।",
-    solution_en: "<b>1. Key Fact:</b><br>• The <b>increasing concentration of greenhouse gases</b> (mainly Carbon Dioxide $CO_2$) traps heat in the atmosphere, causing Global Warming.",
-    trick_hi: "ग्रीनहाउस गैसें ($CO_2$) गर्मी को कैद कर लेती हैं जिससे ग्लोबल वार्मिंग होती है।",
-    trick_en: "Greenhouse gases trap heat -> Global Warming.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#fef2f2" stroke="#ef4444" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#991b1b" text-anchor="middle">पृथ्वी के औसत तापमान में वृद्धि (Global Warming)</text>
-      <text x="175" y="70" font-size="13" font-weight="900" fill="#dc2626" text-anchor="middle">🌡️ कारण: ग्रीनहाउस गैसों (CO₂) की बढ़ती मात्रा</text>
-    </svg>`
-  },
-
-  // Q43 Target Key: A (नवीकरणीय संसाधन / Renewable Resources)
-  {
-    id: 43,
-    topic: "पर्यावरण एवं प्राकृतिक संसाधन",
-    question_hi: "प्राकृतिक रूप से दोबारा प्राप्त होने वाले संसाधन क्या कहलाते हैं?",
-    question_en: "What are the resources that can be replenished naturally called?",
-    options_hi: ["(a) नवीकरणीय संसाधन", "(b) अनवीकरणीय संसाधन", "(c) जीवाश्म ईंधन", "(d) कृत्रिम संसाधन"],
-    options_en: ["(a) Renewable Resources", "(b) Non-renewable Resources", "(c) Fossil Fuels", "(d) Artificial Resources"],
-    answer: "(a)",
-    formula_hi: "सौर ऊर्जा, पवन ऊर्जा एवं जल = नवीकरणीय संसाधन (Renewable Resources)",
-    formula_en: "Naturally replenished resources (Solar, Wind, Water) = Renewable Resources",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• वे प्राकृतिक संसाधन जो उपयोग के बाद प्रकृति में स्वतः दोबारा उत्पन्न या नवीकृत हो जाते हैं और समाप्त नहीं होते, उन्हें <b>नवीकरणीय संसाधन (Renewable Resources)</b> कहते हैं। जैसे — सौर ऊर्जा और पवन ऊर्जा।",
-    solution_en: "<b>1. Key Fact:</b><br>• Resources that are naturally replenished and inexhaustible (like solar energy, wind energy, water) are called <b>Renewable Resources</b>.",
-    trick_hi: "जो बार-बार नया (नवीन) मिल सके = नवीकरणीय संसाधन (सूर्य व पवन ऊर्जा)!",
-    trick_en: "Can be renewed naturally = Renewable Resources.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#065f46" text-anchor="middle">प्राकृतिक रूप से पुनः प्राप्त होने वाले संसाधन</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#059669" text-anchor="middle">♻️ नवीकरणीय संसाधन (Renewable Resources)</text>
-    </svg>`
-  },
-
-  // Q44 Target Key: D (22 अप्रैल / 22 April)
-  {
-    id: 44,
-    topic: "पर्यावरण एवं प्राकृतिक संसाधन",
-    question_hi: "पृथ्वी दिवस कब मनाया जाता है?",
-    question_en: "When is Earth Day celebrated every year?",
-    options_hi: ["(a) 5 जून", "(b) 22 मार्च", "(c) 16 सितंबर", "(d) 22 अप्रैल"],
-    options_en: ["(a) 5 June", "(b) 22 March", "(c) 16 September", "(d) 22 April"],
-    answer: "(d)",
-    formula_hi: "विश्व पृथ्वी दिवस (Earth Day) = 22 अप्रैल",
-    formula_en: "World Earth Day = 22 April",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• पृथ्वी के पर्यावरण के संरक्षण और जागरूकता के लिए प्रतिवर्ष <b>22 अप्रैल</b> को <b>पृथ्वी दिवस (Earth Day)</b> मनाया जाता है।<br>• 22 मार्च को 'विश्व जल दिवस' और 5 जून को 'विश्व पर्यावरण दिवस' मनाया जाता है।",
-    solution_en: "<b>1. Key Fact:</b><br>• <b>Earth Day</b> is celebrated annually on <b>22 April</b> across the world to support environmental protection.",
-    trick_hi: "22 मार्च = जल दिवस | 22 अप्रैल = पृथ्वी दिवस | 5 जून = पर्यावरण दिवस!",
-    trick_en: "22 March = Water Day | 22 April = Earth Day | 5 June = Environment Day.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#0369a1" text-anchor="middle">विश्व पृथ्वी दिवस (World Earth Day)</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#0284c7" text-anchor="middle">🌍 22 अप्रैल (22 April)</text>
-    </svg>`
-  },
-
-  // Q45 Target Key: B (5 जून / 5 June)
-  {
-    id: 45,
-    topic: "पर्यावरण एवं प्राकृतिक संसाधन",
-    question_hi: "विश्व पर्यावरण दिवस कब मनाया जाता है?",
-    question_en: "When is World Environment Day celebrated?",
-    options_hi: ["(a) 22 अप्रैल", "(b) 5 जून", "(c) 21 जून", "(d) 1 दिसंबर"],
-    options_en: ["(a) 22 April", "(b) 5 June", "(c) 21 June", "(d) 1 December"],
-    answer: "(b)",
-    formula_hi: "विश्व पर्यावरण दिवस (World Environment Day) = 5 जून",
-    formula_en: "World Environment Day = 5 June",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• प्रकृति और पर्यावरण के संरक्षण के प्रति जागरूकता फैलाने के लिए हर वर्ष <b>5 जून</b> को <b>विश्व पर्यावरण दिवस (World Environment Day)</b> मनाया जाता है।",
-    solution_en: "<b>1. Key Fact:</b><br>• <b>World Environment Day</b> is celebrated every year on <b>5 June</b> to encourage awareness and action for the protection of our environment.",
-    trick_hi: "हर साल 5 जून को पेड़ लगाओ — विश्व पर्यावरण दिवस मनाओ!",
-    trick_en: "World Environment Day = 5 June.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#15803d" text-anchor="middle">विश्व पर्यावरण दिवस (World Environment Day)</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#16a34a" text-anchor="middle">🌱 5 जून (5 June)</text>
-    </svg>`
-  },
-
-  // =======================================================================
-  // 🔬 10. वैज्ञानिक उपकरण एवं महत्वपूर्ण खोज (Instruments & Discoveries) [Q46 - Q50]
-  // =======================================================================
-
-  // Q46 Target Key: C (बैरोमीटर / Barometer)
-  {
-    id: 46,
-    topic: "वैज्ञानिक उपकरण एवं महत्वपूर्ण खोज",
-    question_hi: "वायुदाब मापने का यंत्र क्या कहलाता है?",
-    question_en: "What is the instrument used to measure atmospheric pressure called?",
-    options_hi: ["(a) थर्मामीटर", "(b) हाइग्रोमीटर", "(c) बैरोमीटर", "(d) लैक्टोमीटर"],
-    options_en: ["(a) Thermometer", "(b) Hygrometer", "(c) Barometer", "(d) Lactometer"],
-    answer: "(c)",
-    formula_hi: "वायुमंडलीय दाब (Atmospheric Pressure) मापक यंत्र = बैरोमीटर (Barometer)",
-    formula_en: "Instrument measuring Atmospheric Pressure = Barometer",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• पृथ्वी के वायुमंडलीय दाब (Air Pressure) को मापने वाले वैज्ञानिक यंत्र को <b>बैरोमीटर (Barometer)</b> कहते हैं।<br>• थर्मामीटर से तापमान, हाइग्रोमीटर से आर्द्रता और लैक्टोमीटर से दूध की शुद्धता मापी जाती है।",
-    solution_en: "<b>1. Key Fact:</b><br>• A <b>Barometer</b> is a scientific instrument used to measure atmospheric pressure.",
-    trick_hi: "वायुदाब = बैरोमीटर | तापमान = थर्मामीटर | दूध की शुद्धता = लैक्टोमीटर!",
-    trick_en: "Barometer measures Barometric (Atmospheric) Pressure.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#1e40af" text-anchor="middle">वायुमंडलीय दाब (Atmospheric Pressure) मापक</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#2563eb" text-anchor="middle">🧭 बैरोमीटर (Barometer)</text>
-    </svg>`
-  },
-
-  // Q47 Target Key: D (सिस्मोग्राफ / Seismograph)
-  {
-    id: 47,
-    topic: "वैज्ञानिक उपकरण एवं महत्वपूर्ण खोज",
-    question_hi: "भूकंप की तरंगों को रिकॉर्ड करने वाला यंत्र क्या कहलाता है?",
-    question_en: "What is the instrument that records earthquake waves called?",
-    options_hi: ["(a) बैरोमीटर", "(b) एनीमोमीटर", "(c) सोनार", "(d) सिस्मोग्राफ"],
-    options_en: ["(a) Barometer", "(b) Anemometer", "(c) SONAR", "(d) Seismograph"],
-    answer: "(d)",
-    formula_hi: "भूकंपीय तरंगों का अभिलेखन = सिस्मोग्राफ (Seismograph)",
-    formula_en: "Recording of Earthquake Seismic Waves = Seismograph",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• भूकंप आने पर उत्पन्न होने वाली भूकंपीय तरंगों (Seismic Waves) को रिकॉर्ड करने वाले उपकरण को <b>सिस्मोग्राफ (Seismograph)</b> कहते हैं।",
-    solution_en: "<b>1. Key Fact:</b><br>• A <b>Seismograph</b> is the instrument used to detect and record seismic waves caused by earthquakes.",
-    trick_hi: "भूकंप की तरंगों (Seismic waves) का ग्राफ बनाने वाला यंत्र = सिस्मोग्राफ!",
-    trick_en: "Seismic waves are recorded by a Seismograph.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#fef2f2" stroke="#ef4444" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#991b1b" text-anchor="middle">भूकंप की तरंगों को रिकॉर्ड करने वाला यंत्र</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#dc2626" text-anchor="middle">📈 सिस्मोग्राफ (Seismograph)</text>
-    </svg>`
-  },
-
-  // Q48 Target Key: A (एमीटर / Ammeter)
-  {
-    id: 48,
-    topic: "वैज्ञानिक उपकरण एवं महत्वपूर्ण खोज",
-    question_hi: "विद्युत धारा मापने का यंत्र क्या कहलाता है?",
-    question_en: "What is the instrument used to measure electric current called?",
-    options_hi: ["(a) एमीटर", "(b) वोल्टमीटर", "(c) गैल्वेनोमीटर", "(d) ओडोमीटर"],
-    options_en: ["(a) Ammeter", "(b) Voltmeter", "(c) Galvanometer", "(d) Odometer"],
-    answer: "(a)",
-    formula_hi: "विद्युत धारा (Electric Current) मापक = एमीटर (Ammeter) | विभवांतर मापक = वोल्टमीटर",
-    formula_en: "Electric Current Meter = Ammeter | Potential Difference Meter = Voltmeter",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• किसी विद्युत परिपथ में प्रवाहित होने वाली <b>विद्युत धारा (Electric Current)</b> को मापने वाले यंत्र को <b>एमीटर (Ammeter)</b> कहते हैं।<br>• जबकि दो बिंदुओं के बीच विद्युत विभवांतर (वोल्टेज) मापने के लिए 'वोल्टमीटर' का उपयोग होता है।",
-    solution_en: "<b>1. Key Fact:</b><br>• An <b>Ammeter</b> is used to measure electric current (in Amperes) in a circuit, while a Voltmeter measures electric potential difference.",
-    trick_hi: "धारा का मात्रक 'एम्पियर' है और मापने वाला यंत्र 'एमीटर (Ammeter)' है!",
-    trick_en: "Ampere (Current) is measured by Ammeter.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#92400e" text-anchor="middle">परिपथ में विद्युत धारा (Electric Current) का मापन</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#b45309" text-anchor="middle">⚡ एमीटर (Ammeter)</text>
-    </svg>`
-  },
-
-  // Q49 Target Key: B (अलेक्जेंडर फ्लेमिंग / Alexander Fleming)
-  {
-    id: 49,
-    topic: "वैज्ञानिक उपकरण एवं महत्वपूर्ण खोज",
-    question_hi: "पेनिसिलिन की खोज किसने की थी?",
-    question_en: "Who discovered Penicillin (the first antibiotic)?",
-    options_hi: ["(a) लुई पाश्चर", "(b) अलेक्जेंडर फ्लेमिंग", "(c) एडवर्ड जेनर", "(d) रॉबर्ट कोच"],
-    options_en: ["(a) Louis Pasteur", "(b) Alexander Fleming", "(c) Edward Jenner", "(d) Robert Koch"],
-    answer: "(b)",
-    formula_hi: "विश्व की प्रथम एंटीबायोटिक औषधि (पेनिसिलिन) के खोजकर्ता = अलेक्जेंडर फ्लेमिंग (1928)",
-    formula_en: "Discoverer of First Antibiotic (Penicillin) = Alexander Fleming (1928)",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• विश्व की पहली प्रतिजैविक (Antibiotic) दवा <b>पेनिसिलिन (Penicillin)</b> की खोज वर्ष 1928 में <b>सर अलेक्जेंडर फ्लेमिंग (Alexander Fleming)</b> ने की थी।<br>• चेचक के टीके की खोज 'एडवर्ड जेनर' ने की थी।",
-    solution_en: "<b>1. Key Fact:</b><br>• <b>Alexander Fleming</b> discovered <b>Penicillin</b>, the world's first antibiotic medicine, in 1928.",
-    trick_hi: "पेनिसिलिन (पहली एंटीबायोटिक) = अलेक्जेंडर फ्लेमिंग!",
-    trick_en: "Penicillin = Alexander Fleming.",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#065f46" text-anchor="middle">प्रथम एंटीबायोटिक 'पेनिसिलिन' की खोज (1928)</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#059669" text-anchor="middle">💊 अलेक्जेंडर फ्लेमिंग (Alexander Fleming)</text>
-    </svg>`
-  },
-
-  // Q50 Target Key: C (अलेक्जेंडर ग्राहम बेल / Alexander Graham Bell)
-  {
-    id: 50,
-    topic: "वैज्ञानिक उपकरण एवं महत्वपूर्ण खोज",
-    question_hi: "टेलीफोन का आविष्कार किसने किया था?",
-    question_en: "Who invented the Telephone?",
-    options_hi: ["(a) थॉमस अल्वा एडिसन", "(b) गुग्लिल्मो मार्कोनी", "(c) अलेक्जेंडर ग्राहम बेल", "(d) जेम्स वाट"],
-    options_en: ["(a) Thomas Alva Edison", "(b) Guglielmo Marconi", "(c) Alexander Graham Bell", "(d) James Watt"],
-    answer: "(c)",
-    formula_hi: "टेलीफोन के आविष्कारक = अलेक्जेंडर ग्राहम बेल (1876)",
-    formula_en: "Inventor of Telephone = Alexander Graham Bell (1876)",
-    solution_hi: "<b>1. मुख्य तथ्य:</b><br>• <b>टेलीफोन</b> का आविष्कार वर्ष 1876 में <b>अलेक्जेंडर ग्राहम बेल (Alexander Graham Bell)</b> ने किया था।<br>• विद्युत बल्ब का आविष्कार 'थॉमस अल्वा एडिसन' ने और भाप इंजन का आविष्कार 'जेम्स वाट' ने किया था।",
-    solution_en: "<b>1. Key Fact:</b><br>• The <b>Telephone</b> was invented by <b>Alexander Graham Bell</b> in 1876.",
-    trick_hi: "टेलीफोन में घंटी यानी 'बेल (Bell)' बजती है — आविष्कारक 'ग्राहम बेल'!",
-    trick_en: "Telephone rings a 'Bell' -> Alexander Graham Bell!",
-    diagram_svg: `<svg viewBox="0 0 350 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
-      <rect x="20" y="20" width="310" height="65" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.8"/>
-      <text x="175" y="46" font-size="12" font-weight="800" fill="#3730a3" text-anchor="middle">टेलीफोन का आविष्कार (1876)</text>
-      <text x="175" y="70" font-size="14" font-weight="900" fill="#4f46e5" text-anchor="middle">☎️ अलेक्जेंडर ग्राहम बेल (Alexander Graham Bell)</text>
+    formula_hi: "स्थान परिवर्तन के बाद कुल छात्र = (एक व्यक्ति का नया स्थान + दूसरे का पुराना स्थान) − 1",
+    formula_en: "Total Students = (New Position of 1st + Old Position of 2nd) − 1",
+    solution_hi: "<b>1. स्थान का मिलान:</b><br>• स्थान बदलने पर मोहन, सोहन की पुरानी जगह पर बैठता है।<br>• अतः वही एक स्थान बाएँ से 23वाँ और दाएँ से 18वाँ है।<br><br><b>2. कुल छात्रों की संख्या:</b><br>• Total = (बायाँ + दायाँ) − 1<br>• = (23 + 18) − 1 = 41 − 1 = <b>40</b>",
+    solution_en: "<b>1. Position Overlap:</b><br>• After interchanging, the same seat is 23rd from the left and 18th from the right.<br><br><b>2. Total Students:</b><br>• Total = (23 + 18) − 1 = <b>40</b>",
+    trick_hi: "क्रॉस जोड़कर 1 घटाएं: मोहन का नया (23) + सोहन का पुराना (18) − 1 = 40 छात्र!",
+    trick_en: "Cross-add & subtract 1: Mohan's New (23) + Sohan's Old (18) − 1 = 40!",
+    diagram_svg: `<svg viewBox="0 0 350 115" width="100%" height="110" xmlns="http://www.w3.org/2000/svg">
+      <line x1="30" y1="50" x2="320" y2="50" stroke="#475569" stroke-width="2.5"/>
+      <circle cx="110" cy="50" r="6" fill="#3b82f6"/>
+      <circle cx="220" cy="50" r="6" fill="#10b981"/>
+      <text x="110" y="34" font-size="10.5" font-weight="800" fill="#1d4ed8" text-anchor="middle">मोहन (14वाँ L)</text>
+      <text x="220" y="34" font-size="10.5" font-weight="800" fill="#047857" text-anchor="middle">23वाँ L / 18वाँ R</text>
+      <text x="175" y="88" font-size="12.5" font-weight="900" fill="#065f46" text-anchor="middle">कुल छात्र = (23 + 18) − 1 = 40</text>
     </svg>`
   }
 ];
